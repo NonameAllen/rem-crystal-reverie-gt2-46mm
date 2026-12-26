@@ -11,7 +11,7 @@
 ## 表盘设计
 
 - **顶部**：日期 `12/22 周一` + 大号细体时间 `15:51`（Segoe UI Light/Semilight 300，68px，描边 1.2、弱化光晕），无方框/胶囊，文字后加无边框柔和深色光晕保证可读性。
-- **左侧步数环**：已下移至圆心 `(68,248)`（顶部 `y=194`），让出背景 `Re` 文字区域；圈内为 **简易脚印图标 + 5 位数字 + 中文 `步数`**，外圈为实时进度弧。
+- **左侧步数环**：已下移至圆心 `(68,248)`（顶部 `y=194`），让出背景 `Re` 文字区域；圈内为 **重新设计的脚印图标（16×16：两只完全分离的脚印，每只脚为单条闭合脚掌轮廓 + 5 个独立脚趾点，左右镜像错落，无重叠椭圆）+ 5 位数字 + 中文 `步数`**，外圈为实时进度弧。
 - **右侧心率环**：已下移至圆心 `(388,248)`（顶部 `y=194`）；圈内为 **简易心形图标 + 3 位数字 + 中文 `心率`**，外圈为实时进度弧。
 - **左下天气（小圆圈内）**：圆心 `(160,404)`、半径 28 的精致磨砂玻璃圆章，内容从上到下为 **天气图标 → 温度 `18℃` → 天气文字 `多云`**：天气图标使用值码 53（11 张 18×18 图标），温度使用值码 4（2 位数字 + 负号图 + 静态 `℃`），容器 `data_type=21`；依赖手机同步天气到手表。GT2 无天气文字值码，`多云` 为静态背景文字（位于 `(160,422)`，字号 10px）。
 - **右下电量（小圆圈内）**：圆心 `(256,404)`、半径 28 的精致磨砂玻璃圆章，内容从上到下为 **静态电池图标（中心 `(256,395)`）→ 动态电量（值码 9，3 位数字）+ 静态 `%`**；电池图标为静态背景图形，百分比实时。
@@ -25,17 +25,17 @@
 
 | 文件 | 大小（字节） | SHA256（大写） |
 | --- | ---: | --- |
-| [release/Rem_Crystal_Reverie_GT2_46mm.hwt](release/Rem_Crystal_Reverie_GT2_46mm.hwt) | 639,959 | `5F314893BDCCA1187586E86BE1BDCB9DD538F8721FDA81DAC06A58E8C8C0E7FA` |
-| [release/Rem_Crystal_Reverie_preview.png](release/Rem_Crystal_Reverie_preview.png) | 1,041,935 | `22D9752FA4538CF338EE7517266570203DB9CD1D90D708C8A9BD8B356601C441` |
-| [release/Rem_Crystal_Reverie_preview_454.png](release/Rem_Crystal_Reverie_preview_454.png) | 279,160 | `ED882FC11C7A27362A7EE22F27D971BD4F6AA404F9BF75CB1E8F5CFF7FBC55D5` |
-| [release/README.md](release/README.md) | 10,067 | `50829B8F13AB7242243ADD10173B73E5CFDA18BB961FDCDE673174A42E69FAD2` |
+| [release/Rem_Crystal_Reverie_GT2_46mm.hwt](release/Rem_Crystal_Reverie_GT2_46mm.hwt) | 640,090 | `31F6981193108A3DD676315158CE21D24EEF1EFBE2EF6CBB5EE295653061E270` |
+| [release/Rem_Crystal_Reverie_preview.png](release/Rem_Crystal_Reverie_preview.png) | 1,042,113 | `494DAF4A264AFDEADA5CE83A67AD589B0DB75B76188C58CAA7CAE13D4487B8D6` |
+| [release/Rem_Crystal_Reverie_preview_454.png](release/Rem_Crystal_Reverie_preview_454.png) | 279,159 | `F91074CE4EEF2CA0BD1D6D6D580F0B937108D3905B075417B02B0A9002D1D9AA` |
+| [release/README.md](release/README.md) | 10,067 | `CD71F72A58A9BEC4CD46B88D2F004C312AAAB05A689BC957420943ED74EEAFAC` |
 | [release/manifest.json](release/manifest.json) | 2,277 | 见 `release/SHA256SUMS.txt` |
 
 `dist/` 为本地构建输出目录（与 `release/` 字节一致），不纳入仓库；在本地执行 `npm run build` 会重新生成。`release/SHA256SUMS.txt` 覆盖上述 5 个文件。
 
 ```text
-构建时间（UTC）  2026-12-26T02:57:55.719Z
-校验时间（UTC）  2026-12-26T02:57:55.937Z
+构建时间（UTC）  2026-12-26T03:03:18.072Z
+校验时间（UTC）  2026-12-26T03:03:18.322Z
 校验结果         PASS_WITH_WARNINGS_FORMAT_ONLY（40 PASS / 2 WARN / 0 FAIL）
 ```
 
@@ -62,7 +62,7 @@
 
 ## 体积与校验
 
-- 图片数据 `dataBytes=659,972` < 706,560（690 KiB），余量 46,588 字节；最大单图 431,120 < 702,464（686 KiB）；HWT 639,959 < 819,200（800 KiB）。
+- 图片数据 `dataBytes=660,024` < 706,560（690 KiB），余量 46,536 字节；最大单图 431,188 < 702,464（686 KiB）；HWT 640,090 < 819,200（800 KiB）。
 - `layoutBytes=1147`、`tableBytes=752`、94 张图片、20 个元素、15 个动态值码（0,2,4,9,51,52,53,59,60,61,62,70,71,157,161）。
 - 校验：**40 PASS / 2 WARN / 0 FAIL**。两项 WARN：未在实体 GT2 46mm 真机验证；天气值码 4/53 依赖手机同步天气且未真机验证。
 

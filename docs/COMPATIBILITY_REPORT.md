@@ -3,9 +3,9 @@
 | 项目 | 内容 |
 | --- | --- |
 | 产物 | `dist/Rem_Crystal_Reverie_GT2_46mm.hwt` / `release/Rem_Crystal_Reverie_GT2_46mm.hwt` |
-| 大小 / SHA256 | **639,959 字节** / `5F314893BDCCA1187586E86BE1BDCB9DD538F8721FDA81DAC06A58E8C8C0E7FA` |
-| 构建时间（UTC） | `2026-12-26T02:57:55.719Z` |
-| 校验时间（UTC） | `2026-12-26T02:57:55.937Z` |
+| 大小 / SHA256 | **640,090 字节** / `31F6981193108A3DD676315158CE21D24EEF1EFBE2EF6CBB5EE295653061E270` |
+| 构建时间（UTC） | `2026-12-26T03:03:18.072Z` |
+| 校验时间（UTC） | `2026-12-26T03:03:18.322Z` |
 | 校验结果 | **`PASS_WITH_WARNINGS_FORMAT_ONLY`**：40 PASS / 2 WARN / 0 FAIL |
 | 硬件验证 | **未进行**（无实体 GT2 46mm / Android 手机） |
 
@@ -20,13 +20,13 @@
 
 ## 2. 容器与二进制
 
-- 二进制版本 2；布局 **1147** 字节；图片表 **752** 字节（94×8）；图片数据 **659,972** 字节；`com.huawei.watchface` 未压缩 **661,887** 字节（16+1147+752+659,972）。
+- 二进制版本 2；布局 **1147** 字节；图片表 **752** 字节（94×8）；图片数据 **660,024** 字节；`com.huawei.watchface` 未压缩 **661,939** 字节（16+1147+752+660,024）。
 - preamble：`55 55 55 55 01 00 00 01`。
 - **94 张**图片全部 ARGB8888（`0x8888`），RLE 全部精确解码。
 - 元素 **20** 个：背景 1、时间 digit 4、日期 digit 4、小组件 4（步数/心率/电量/天气）；非小组件图层 16 个。
 - 动态值码 **15** 个各出现一次：0,2,4,9,51,52,53,59,60,61,62,70,71,157,161；无 text/bar/hand 或静态伪数据层。
 - 小组件 data_type：步数 10、心率 11、电量 17、天气 21；均带透明预览图。
-- `hashCode`：`2458C60D98A5701ACB1A03E234C662120C30CF6B7B768F28E132994924DF366B,2837EF39ABAEDC4B43D94053172827DD9AEADC46797BABA3D80F51C416853D0C`。
+- `hashCode`：`2458C60D98A5701ACB1A03E234C662120C30CF6B7B768F28E132994924DF366B,C820E29C290A470BF1255090A771F7E2087E0B137040A0357E49301BA8DB7701`。
 
 ### 全部元素
 
@@ -63,10 +63,10 @@
 | 条目 | 未压缩 | 压缩后 | 方式 |
 | --- | ---: | ---: | --- |
 | `description.xml` | 375 | 240 | deflate |
-| `com.huawei.watchface` | 661,887 | 385,022 | deflate |
+| `com.huawei.watchface` | 661,939 | 385,022 | deflate |
 | `preview/` | 0 | 0 | stored |
-| `preview/cover.jpg` | 194,730 | 192,191 | deflate |
-| `preview/icon_small.jpg` | 58,701 | 58,217 | deflate |
+| `preview/cover.jpg` | 194,800 | 192,239 | deflate |
+| `preview/icon_small.jpg` | 58,717 | 58,235 | deflate |
 | `hashCode` | 129 | 86 | deflate |
 
 ZIP 条目、本地头、CRC32、大小全部 PASS。
@@ -75,22 +75,22 @@ ZIP 条目、本地头、CRC32、大小全部 PASS。
 
 | 指标 | 实测 | 保守上限 | 余量 | 结果 |
 | --- | ---: | ---: | ---: | --- |
-| 图片数据 `dataBytes` | 659,972 | 706,560（690 KiB） | 46,588 | PASS |
-| 最大单图（FAT） | 431,120 | 702,464（686 KiB） | 271,344 | PASS |
-| HWT 文件 | 639,959 | 819,200（800 KiB） | 183,744 | PASS |
+| 图片数据 `dataBytes` | 660,024 | 706,560（690 KiB） | 46,536 | PASS |
+| 最大单图（FAT） | 431,188 | 702,464（686 KiB） | 271,276 | PASS |
+| HWT 文件 | 640,090 | 819,200（800 KiB） | 183,744 | PASS |
 
-补充：`build-metadata.bodyBytes=660,724`（含 752 字节 FAT，较 706,560 余 45,836）；背景 `packedBytes=429,752`；缩略图 `packedBytes=76,756`。上限来自 GT2e/上游经验，非 GT2 46mm 固件实测。
+补充：`build-metadata.bodyBytes=660,776`（含 752 字节 FAT，较 706,560 余 45,784）；背景 `packedBytes=429,752`；缩略图 `packedBytes=76,756`。上限来自 GT2e/上游经验，非 GT2 46mm 固件实测。
 
 ## 6. 预览校验
 
 | 图片 | 尺寸 | 平均亮度 | 亮度标准差 | 亮像素占比 | 采样颜色 |
 | --- | --- | ---: | ---: | ---: | ---: |
-| `cover.jpg` | 960×960 | 103.61 | 76.31 | 0.304 | 4,572 |
-| `icon_small.jpg` | 390×390 | 103.35 | 75.97 | 0.304 | 3,738 |
-| `Rem_Crystal_Reverie_preview.png` | 960×960 | 107.81 | 71.95 | 0.311 | 4,262 |
-| `Rem_Crystal_Reverie_preview_454.png` | 454×454 | 107.81 | 72.62 | 0.311 | 3,633 |
+| `cover.jpg` | 960×960 | 103.57 | 76.30 | 0.304 | 4,555 |
+| `icon_small.jpg` | 390×390 | 103.35 | 75.96 | 0.304 | 3,721 |
+| `Rem_Crystal_Reverie_preview.png` | 960×960 | 107.78 | 71.95 | 0.311 | 4,254 |
+| `Rem_Crystal_Reverie_preview_454.png` | 454×454 | 107.78 | 72.62 | 0.311 | 3,611 |
 
-`Rem_Crystal_Reverie_preview.png`：1,041,935 字节，SHA256 `22D9752FA4538CF338EE7517266570203DB9CD1D90D708C8A9BD8B356601C441`；`Rem_Crystal_Reverie_preview_454.png`：279,160 字节，SHA256 `ED882FC11C7A27362A7EE22F27D971BD4F6AA404F9BF75CB1E8F5CFF7FBC55D5`。
+`Rem_Crystal_Reverie_preview.png`：1,042,113 字节，SHA256 `494DAF4A264AFDEADA5CE83A67AD589B0DB75B76188C58CAA7CAE13D4487B8D6`；`Rem_Crystal_Reverie_preview_454.png`：279,159 字节，SHA256 `F91074CE4EEF2CA0BD1D6D6D580F0B937108D3905B075417B02B0A9002D1D9AA`。
 
 ## 7. 检查汇总与警告
 

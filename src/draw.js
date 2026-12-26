@@ -361,38 +361,54 @@ function drawHeartIcon(g, cx, cy, size = 13) {
   g.restore();
 }
 
-function drawFootprintsIcon(g, cx, cy, size = 14) {
+function drawFootprintsIcon(g, cx, cy, size = 16) {
   g.save();
   g.translate(cx, cy);
   g.lineJoin = 'round';
-  g.lineWidth = 1.5;
+  g.lineCap = 'round';
+  g.lineWidth = 1.25;
   g.strokeStyle = 'rgba(4, 14, 38, 0.92)';
   g.fillStyle = 'rgba(225, 247, 255, 0.97)';
   g.shadowColor = 'rgba(95, 205, 255, 0.85)';
-  g.shadowBlur = 4;
-  const drawFoot = (dx, dy, rot, scale) => {
+  g.shadowBlur = 3.5;
+  const k = size / 16;
+  const drawFoot = (dx, dy, rot, mirror) => {
     g.save();
     g.translate(dx, dy);
     g.rotate(rot);
-    g.scale(scale, scale);
+    g.scale(mirror ? -k : k, k);
+    // One continuous sole silhouette (ball -> arch -> heel), no overlapping
+    // ellipses. Each foot is a single closed path.
     g.beginPath();
-    g.ellipse(0, 1.5, 2.6, 4.4, 0, 0, Math.PI * 2);
-    g.stroke();
+    g.moveTo(0, -5.0);
+    g.bezierCurveTo(2.4, -5.0, 3.1, -3.0, 2.9, -1.2);
+    g.bezierCurveTo(2.7, 0.3, 1.9, 1.0, 1.9, 2.2);
+    g.bezierCurveTo(1.9, 3.6, 2.6, 4.4, 2.4, 5.6);
+    g.bezierCurveTo(2.2, 6.8, 1.2, 7.2, 0, 7.2);
+    g.bezierCurveTo(-1.2, 7.2, -2.2, 6.8, -2.4, 5.6);
+    g.bezierCurveTo(-2.6, 4.4, -1.9, 3.6, -1.9, 2.2);
+    g.bezierCurveTo(-1.9, 1.0, -2.7, 0.3, -2.9, -1.2);
+    g.bezierCurveTo(-3.1, -3.0, -2.4, -5.0, 0, -5.0);
+    g.closePath();
     g.fill();
-    g.beginPath();
-    g.ellipse(0, 6.0, 1.7, 2.0, 0, 0, Math.PI * 2);
     g.stroke();
-    g.fill();
-    for (const [tx, ty, rr] of [[-2.1, -3.5, 1.05], [-0.7, -4.5, 1.15], [0.8, -4.3, 1.05], [2.1, -3.3, 0.9]]) {
+    // Five separated toe dots above the sole (no outlines so they do not merge).
+    g.shadowBlur = 0;
+    const toes = [
+      [-2.40, -6.15, 0.55], [-1.20, -6.85, 0.54], [0.00, -7.05, 0.50],
+      [1.20, -6.85, 0.46], [2.35, -6.20, 0.42],
+    ];
+    for (const [tx, ty, rr] of toes) {
       g.beginPath();
       g.arc(tx, ty, rr, 0, Math.PI * 2);
       g.fill();
     }
     g.restore();
   };
-  const k = size / 14;
-  drawFoot(-3.6 * k, -0.6 * k, -0.22, k);
-  drawFoot(3.4 * k, 2.4 * k, 0.2, k);
+  // Two clearly separated footprints, slightly staggered and mirrored so the
+  // big toes face inward. No shapes overlap.
+  drawFoot(-4.4 * k, 0.4 * k, -0.10, true);
+  drawFoot(4.4 * k, -0.4 * k, 0.10, false);
   g.restore();
 }
 
@@ -551,7 +567,7 @@ function composeBackground(bgImage) {
   drawBatteryIcon(g, LAYOUT.battery.icon.cx, LAYOUT.battery.icon.cy);
 
   // Simple icons + Chinese labels inside each ring (no STEPS/BPM, no boxes).
-  drawFootprintsIcon(g, LAYOUT.steps.cx, LAYOUT.steps.cy - 22, 14);
+  drawFootprintsIcon(g, LAYOUT.steps.cx, LAYOUT.steps.cy - 22, 16);
   drawHeartIcon(g, LAYOUT.heart.cx, LAYOUT.heart.cy - 22, 13);
   drawFloatingText(g, LAYOUT.steps.label.text, LAYOUT.steps.label.x, LAYOUT.steps.label.y, {
     font: '700 11px "Microsoft YaHei", "Segoe UI", sans-serif', outline: 2.4, glowBlur: 2.0,
