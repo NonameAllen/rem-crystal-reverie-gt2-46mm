@@ -502,39 +502,40 @@ function drawMiniCircle(g, cx, cy, R = 28) {
   g.restore();
 }
 
-// Static battery icon shown above the live percentage inside the battery ring.
+// Static vertical battery icon shown above the live percentage inside the
+// battery ring: terminal nub on top, portrait body, three level bars.
 function drawBatteryIcon(g, cx, cy) {
   g.save();
   g.translate(cx, cy);
   g.lineJoin = 'round';
   g.lineCap = 'round';
-  // Terminal nub on the right.
+  // Terminal nub on top.
   g.shadowColor = 'rgba(110, 210, 255, 0.85)';
   g.shadowBlur = 4;
   g.fillStyle = 'rgba(225, 248, 255, 0.95)';
   g.strokeStyle = 'rgba(4, 14, 38, 0.92)';
-  g.lineWidth = 1.4;
+  g.lineWidth = 1.3;
   g.beginPath();
-  g.roundRect(9.0, -2.6, 3.0, 5.2, 1.1);
+  g.roundRect(-2.2, -8.4, 4.4, 2.6, 0.8);
   g.stroke();
   g.fill();
-  // Battery body (dark glass fill + bright icy outline).
+  // Portrait battery body (dark glass fill + bright icy outline).
   g.fillStyle = 'rgba(8, 24, 64, 0.78)';
   g.strokeStyle = 'rgba(225, 248, 255, 0.96)';
-  g.lineWidth = 1.7;
+  g.lineWidth = 1.6;
   g.beginPath();
-  g.roundRect(-11.5, -5.2, 20.0, 10.4, 2.4);
+  g.roundRect(-4.6, -6.0, 9.2, 14.2, 2.2);
   g.stroke();
   g.fill();
   g.shadowBlur = 0;
-  // Three filled level bars.
-  const grad = g.createLinearGradient(0, -3, 0, 3);
+  // Three horizontal level bars stacked inside the vertical body.
+  const grad = g.createLinearGradient(-3, 0, 3, 0);
   grad.addColorStop(0, '#ffffff');
   grad.addColorStop(1, '#7fe0ff');
   g.fillStyle = grad;
   for (let i = 0; i < 3; i++) {
     g.beginPath();
-    g.roundRect(-8.6 + i * 5.4, -2.7, 3.8, 5.4, 0.9);
+    g.roundRect(-3.0, -4.2 + i * 3.4, 6.0, 2.5, 0.7);
     g.fill();
   }
   g.restore();
@@ -578,7 +579,7 @@ function composeBackground(bgImage) {
 
   // Static marks: ℃, time colon, date slash, battery percent.
   drawFloatingText(g, '℃', LAYOUT.weather.degree.x, LAYOUT.weather.degree.y, {
-    font: '700 15px "Microsoft YaHei", "Segoe UI", sans-serif', outline: 2.2, glowBlur: 2.5,
+    font: '700 12px "Microsoft YaHei", "Segoe UI", sans-serif', outline: 2.0, glowBlur: 2.0,
   });
   // Weather condition text is static background text (default 多云); GT2 HWT
   // has no weather-text value code, so icon and temperature are live while the
@@ -687,9 +688,9 @@ function renderFace454(assets, values = SAMPLE) {
   const tempCell = w.temp.w / w.temp.places;
   const tempChars = [...String(Math.abs(temp)).replace(/\D/g, '')].slice(0, w.temp.places);
   const tempStart = w.temp.x - tempCell * tempChars.length;
-  drawNumber(g, assets.mediumDigits, w.temp, Math.abs(temp), w.temp.places, 2);
+  drawNumber(g, assets.tempDigits, w.temp, Math.abs(temp), w.temp.places, 2);
   if (temp < 0) {
-    g.drawImage(pictureCanvas(imOf(assets.minusSign)), Math.round(tempStart - 10), w.temp.y + 1);
+    g.drawImage(pictureCanvas(imOf(assets.tempMinus)), Math.round(tempStart - 8), w.temp.y);
   }
   const wi = assets.weatherIcons[values.weather] || assets.weatherIcons[0];
   g.drawImage(pictureCanvas(imOf(wi)), w.icon.x, w.icon.y);

@@ -118,11 +118,13 @@ async function main() {
   const stepDigits = glyphs.stepDigits.map((g) => addImage(g.im));
   const stepsDigits = glyphs.stepsDigits.map((g) => addImage(g.im));
   const mediumDigits = glyphs.mediumDigits.map((g) => addImage(g.im));
+  const tempDigits = glyphs.tempDigits.map((g) => addImage(g.im));
   const weatherIcons = glyphs.weatherIcons.map((g) => addImage(g.im));
-  const minusSign = addImage(glyphs.minusSign.im);
+  const tempMinus = addImage(glyphs.tempMinus.im);
   const blankStep = addImage(glyphs.blankStep);
   const blankSteps = addImage(glyphs.blankSteps);
   const blankMedium = addImage(glyphs.blankMedium);
+  const blankTemp = addImage(glyphs.blankTemp);
   const stepsArc = addImage(glyphs.stepsArc.im);
   const heartArc = addImage(glyphs.heartArc.im);
 
@@ -213,8 +215,8 @@ async function main() {
     x: w.icon.x, y: w.icon.y,
   };
   const weatherTempSpec = {
-    kind: 'number', source: VALUE_CODES.temperature, digits: mediumDigits,
-    defaults: [blankMedium, blankMedium], align: 2, sign: minusSign,
+    kind: 'number', source: VALUE_CODES.temperature, digits: tempDigits,
+    defaults: [blankTemp, blankTemp], align: 2, sign: tempMinus,
     x: w.temp.x, y: w.temp.y, w: w.temp.w, h: w.temp.h,
   };
   layout = HW.addWidget(layout, {
@@ -235,11 +237,13 @@ async function main() {
     stepDigits: stepDigits.map(assetAt),
     stepsDigits: stepsDigits.map(assetAt),
     mediumDigits: mediumDigits.map(assetAt),
+    tempDigits: tempDigits.map(assetAt),
     weatherIcons: weatherIcons.map(assetAt),
-    minusSign: images[minusSign],
+    tempMinus: images[tempMinus],
     blankStep: images[blankStep],
     blankSteps: images[blankSteps],
     blankMedium: images[blankMedium],
+    blankTemp: images[blankTemp],
     stepsArc: images[stepsArc],
     heartArc: images[heartArc],
   };
@@ -360,9 +364,10 @@ async function main() {
     stepDigits: stepDigits.map((i) => i + 1),
     stepsDigits: stepsDigits.map((i) => i + 1),
     mediumDigits: mediumDigits.map((i) => i + 1),
-    minusSign: minusSign + 1,
+    tempDigits: tempDigits.map((i) => i + 1),
+    tempMinus: tempMinus + 1,
     weatherIcons: weatherIcons.map((i) => i + 1),
-    blankStep: blankStep + 1, blankSteps: blankSteps + 1, blankMedium: blankMedium + 1,
+    blankStep: blankStep + 1, blankSteps: blankSteps + 1, blankMedium: blankMedium + 1, blankTemp: blankTemp + 1,
     stepsArc: stepsArc + 1, heartArc: heartArc + 1,
     previews: [stepsPreview + 1, heartPreview + 1, batteryPreview + 1, weatherPreview + 1],
   };

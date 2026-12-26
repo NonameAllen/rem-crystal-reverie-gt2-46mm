@@ -1,6 +1,6 @@
 {
   "reportVersion": 1,
-  "generatedAt": "2026-12-26T03:03:18.322Z",
+  "generatedAt": "2026-12-26T03:13:37.260Z",
   "project": "Rem Crystal Reverie — Huawei Watch GT2 46mm watch face",
   "device": {
     "screenCode": "HWHD02",
@@ -29,8 +29,8 @@
   },
   "artifact": {
     "path": "dist/Rem_Crystal_Reverie_GT2_46mm.hwt",
-    "bytes": 640090,
-    "sha256": "31F6981193108A3DD676315158CE21D24EEF1EFBE2EF6CBB5EE295653061E270"
+    "bytes": 643360,
+    "sha256": "2C412867C4D725DF1B349AA88C3708700B778513B10898D88FFAC6FA0201D6FB"
   },
   "summary": {
     "passed": 40,
@@ -46,8 +46,8 @@
       "status": "PASS",
       "details": {
         "path": "dist\\Rem_Crystal_Reverie_GT2_46mm.hwt",
-        "bytes": 640090,
-        "sha256": "31F6981193108A3DD676315158CE21D24EEF1EFBE2EF6CBB5EE295653061E270"
+        "bytes": 643360,
+        "sha256": "2C412867C4D725DF1B349AA88C3708700B778513B10898D88FFAC6FA0201D6FB"
       }
     },
     {
@@ -55,7 +55,7 @@
       "title": "HWT is a real archive, not an image renamed to .hwt",
       "status": "PASS",
       "details": {
-        "bytes": 640090
+        "bytes": 643360
       }
     },
     {
@@ -92,8 +92,8 @@
         },
         {
           "name": "com.huawei.watchface",
-          "bytes": 661939,
-          "compressedBytes": 388632,
+          "bytes": 668388,
+          "compressedBytes": 392584,
           "method": "deflate"
         },
         {
@@ -104,14 +104,14 @@
         },
         {
           "name": "preview/cover.jpg",
-          "bytes": 194800,
-          "compressedBytes": 192239,
+          "bytes": 194372,
+          "compressedBytes": 191807,
           "method": "deflate"
         },
         {
           "name": "preview/icon_small.jpg",
-          "bytes": 58717,
-          "compressedBytes": 58235,
+          "bytes": 58535,
+          "compressedBytes": 57985,
           "method": "deflate"
         },
         {
@@ -175,11 +175,11 @@
       "status": "PASS",
       "details": {
         "version": 2,
-        "layoutBytes": 1147,
-        "pictures": 94,
-        "tableBytes": 752,
-        "dataBytes": 660024,
-        "largestPictureBytes": 431188,
+        "layoutBytes": 1148,
+        "pictures": 105,
+        "tableBytes": 840,
+        "dataBytes": 666384,
+        "largestPictureBytes": 432044,
         "preamble": "5555555501000001",
         "preambleVariant": "editor-55-family"
       }
@@ -213,8 +213,8 @@
         "width": 250,
         "height": 250,
         "format": "ARGB8888",
-        "meanLuminance": 105.89,
-        "luminanceStdDev": 71.11,
+        "meanLuminance": 105.7,
+        "luminanceStdDev": 70.81,
         "opaqueFraction": 1
       }
     },
@@ -232,7 +232,7 @@
       "title": "All pictures are stored as ARGB8888 (0x8888), the round-screen format",
       "status": "PASS",
       "details": {
-        "count": 94
+        "count": 105
       }
     },
     {
@@ -463,8 +463,8 @@
         {
           "name": "battery",
           "source": 9,
-          "x": 232,
-          "y": 403,
+          "x": 251,
+          "y": 405,
           "w": 36,
           "h": 18,
           "places": 3,
@@ -480,12 +480,12 @@
         {
           "name": "temperature",
           "source": 4,
-          "x": 168,
-          "y": 398,
-          "w": 30,
-          "h": 20,
+          "x": 186,
+          "y": 400,
+          "w": 22,
+          "h": 16,
           "places": 2,
-          "digitWidth": 15,
+          "digitWidth": 11,
           "align": 2,
           "parent": "g3.c3",
           "allDigitsOk": true,
@@ -544,7 +544,7 @@
           "parentId": "g3.c0",
           "index": 0,
           "tapApp": 10,
-          "preview": 90,
+          "preview": 101,
           "childLayers": 2,
           "rect": {
             "x": 14,
@@ -561,7 +561,7 @@
           "parentId": "g3.c1",
           "index": 1,
           "tapApp": 11,
-          "preview": 91,
+          "preview": 102,
           "childLayers": 2,
           "rect": {
             "x": 334,
@@ -578,10 +578,10 @@
           "parentId": "g3.c2",
           "index": 2,
           "tapApp": 17,
-          "preview": 92,
+          "preview": 103,
           "childLayers": 1,
           "rect": {
-            "x": 222,
+            "x": 241,
             "y": 370,
             "w": 68,
             "h": 68
@@ -594,10 +594,10 @@
           "parentId": "g3.c3",
           "index": 3,
           "tapApp": 21,
-          "preview": 93,
+          "preview": 104,
           "childLayers": 2,
           "rect": {
-            "x": 126,
+            "x": 145,
             "y": 370,
             "w": 68,
             "h": 68
@@ -622,7 +622,7 @@
       "title": "Every structurally referenced picture exists in the table and matches the layout name scan",
       "status": "PASS",
       "details": {
-        "referencedPictures": 93,
+        "referencedPictures": 104,
         "missing": [],
         "matchesNameScan": true
       }
@@ -632,8 +632,8 @@
       "title": "All non-thumbnail pictures are referenced; thumbnail 001 is reserved for the watch list",
       "status": "PASS",
       "details": {
-        "totalPictures": 94,
-        "referenced": 93,
+        "totalPictures": 105,
+        "referenced": 104,
         "unreferenced": [
           0
         ]
@@ -644,9 +644,9 @@
       "title": "Encoded picture data is below the conservative GT2 690 KiB body budget",
       "status": "PASS",
       "details": {
-        "bodyBytes": 660024,
+        "bodyBytes": 666384,
         "limitBytes": 706560,
-        "marginBytes": 46536
+        "marginBytes": 40176
       }
     },
     {
@@ -655,7 +655,7 @@
       "status": "PASS",
       "details": {
         "largestPicture": "002",
-        "bytes": 431188,
+        "bytes": 432044,
         "limitBytes": 702464
       }
     },
@@ -664,7 +664,7 @@
       "title": "HWT file is below 800 KiB",
       "status": "PASS",
       "details": {
-        "bytes": 640090
+        "bytes": 643360
       }
     },
     {
@@ -672,7 +672,7 @@
       "title": "hashCode matches uppercase SHA-256 of description.xml and com.huawei.watchface",
       "status": "PASS",
       "details": {
-        "hashCode": "2458C60D98A5701ACB1A03E234C662120C30CF6B7B768F28E132994924DF366B,C820E29C290A470BF1255090A771F7E2087E0B137040A0357E49301BA8DB7701"
+        "hashCode": "2458C60D98A5701ACB1A03E234C662120C30CF6B7B768F28E132994924DF366B,F030338F222AF19B5223AA000AE5958DE73331644DB52DAEFFE80FACF2A1D1AD"
       }
     },
     {
@@ -700,10 +700,10 @@
       "details": {
         "width": 960,
         "height": 960,
-        "meanLuminance": 103.57,
-        "luminanceStdDev": 76.3,
-        "brightFraction": 0.304,
-        "sampledColors": 4555,
+        "meanLuminance": 103.39,
+        "luminanceStdDev": 75.98,
+        "brightFraction": 0.302,
+        "sampledColors": 4586,
         "label": "cover"
       }
     },
@@ -714,10 +714,10 @@
       "details": {
         "width": 390,
         "height": 390,
-        "meanLuminance": 103.58,
-        "luminanceStdDev": 75.96,
-        "brightFraction": 0.304,
-        "sampledColors": 3721,
+        "meanLuminance": 103.4,
+        "luminanceStdDev": 75.64,
+        "brightFraction": 0.302,
+        "sampledColors": 3724,
         "label": "icon"
       }
     },
@@ -728,10 +728,10 @@
       "details": {
         "width": 960,
         "height": 960,
-        "meanLuminance": 107.78,
-        "luminanceStdDev": 71.95,
-        "brightFraction": 0.311,
-        "sampledColors": 4254,
+        "meanLuminance": 107.59,
+        "luminanceStdDev": 71.62,
+        "brightFraction": 0.309,
+        "sampledColors": 4266,
         "label": "Rem_Crystal_Reverie_preview.png"
       }
     },
@@ -742,10 +742,10 @@
       "details": {
         "width": 454,
         "height": 454,
-        "meanLuminance": 107.78,
-        "luminanceStdDev": 72.62,
-        "brightFraction": 0.312,
-        "sampledColors": 3611,
+        "meanLuminance": 107.6,
+        "luminanceStdDev": 72.28,
+        "brightFraction": 0.31,
+        "sampledColors": 3613,
         "label": "Rem_Crystal_Reverie_preview_454.png"
       }
     },

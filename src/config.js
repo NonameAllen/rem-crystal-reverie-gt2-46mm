@@ -99,24 +99,24 @@ const LAYOUT = Object.freeze({
     number: Object.freeze({ x: 366, y: 240, w: 45, h: 20, cellW: 15, cellH: 20, places: 3 }),
     label: Object.freeze({ x: 388, y: 270, text: '心率' }),
   }),
-  // Bottom-left live weather inside a small glass circle (centre 160,404, R=28):
-  // temperature (value 4) + static ℃ + icon (value 53).
+  // Bottom-left live weather inside a small glass circle (centre 179,404, R=28,
+  // symmetric with battery about the screen centre line x=227).
   weather: Object.freeze({
-    widget: Object.freeze({ x: 126, y: 370, w: 68, h: 68 }),
+    widget: Object.freeze({ x: 145, y: 370, w: 68, h: 68 }),
     // Top -> bottom: weather icon, temperature + ℃, weather text.
-    icon: Object.freeze({ x: 151, y: 380, w: 18, h: 18 }),
-    temp: Object.freeze({ x: 168, y: 398, w: 30, h: 20, cellW: 15, cellH: 20, places: 2 }),
-    degree: Object.freeze({ x: 173, y: 409 }),
+    icon: Object.freeze({ x: 170, y: 380, w: 18, h: 18 }),
+    temp: Object.freeze({ x: 186, y: 400, w: 22, h: 16, cellW: 11, cellH: 16, places: 2 }),
+    degree: Object.freeze({ x: 189, y: 408 }),
     // GT2 HWT has no weather-condition text value code; this label is static
     // background text (default 多云), while icon and temperature are live.
-    condition: Object.freeze({ x: 160, y: 422, text: '多云' }),
+    condition: Object.freeze({ x: 179, y: 422, text: '多云' }),
   }),
-  // Bottom-right battery percentage inside a small glass circle (centre 256,404, R=28).
+  // Bottom-right battery percentage inside a small glass circle (centre 275,404, R=28).
   battery: Object.freeze({
-    widget: Object.freeze({ x: 222, y: 370, w: 68, h: 68 }),
-    number: Object.freeze({ x: 232, y: 403, w: 36, h: 18, cellW: 12, cellH: 18, places: 3 }),
-    percent: Object.freeze({ x: 268, y: 403, w: 10, h: 18 }),
-    icon: Object.freeze({ cx: 256, cy: 395 }),
+    widget: Object.freeze({ x: 241, y: 370, w: 68, h: 68 }),
+    number: Object.freeze({ x: 251, y: 405, w: 36, h: 18, cellW: 12, cellH: 18, places: 3 }),
+    percent: Object.freeze({ x: 287, y: 405, w: 10, h: 18 }),
+    icon: Object.freeze({ cx: 275, cy: 395 }),
   }),
 });
 

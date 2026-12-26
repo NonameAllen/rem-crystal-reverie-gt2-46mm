@@ -129,6 +129,12 @@ const STEPS_STYLE = {
   glow: { color: 'rgba(92, 196, 255, 0.62)', blur: 1.8 },
   outline: { color: 'rgba(2, 10, 32, 0.92)', width: 1.4 },
 };
+const TEMP_STYLE = {
+  family: LATIN, weight: 700, size: 17, padX: 0.4, padY: 0.6,
+  fillTop: '#ffffff', fillMid: '#eaf9ff', fillBottom: '#b4e4ff',
+  glow: { color: 'rgba(92, 196, 255, 0.58)', blur: 1.5 },
+  outline: { color: 'rgba(2, 10, 32, 0.90)', width: 1.1 },
+};
 const MEDIUM_STYLE = {
   family: LATIN, weight: 700, size: 22, padX: 1.2, padY: 1,
   fillTop: '#ffffff', fillMid: '#eaf9ff', fillBottom: '#b2e2ff',
@@ -307,6 +313,8 @@ function buildGlyphAssets() {
   const stepsDigits = [...'0123456789'].map((d) => glyph(d, 13, 22, STEPS_STYLE, DIGIT_OPTS));
   const mediumDigits = [...'0123456789'].map((d) => glyph(d, 15, 20, MEDIUM_STYLE, DIGIT_OPTS));
   const minusSign = glyph('-', 12, 18, { ...STEP_STYLE, size: 20, padX: 1, padY: 1 }, DIGIT_OPTS);
+  const tempDigits = [...'0123456789'].map((d) => glyph(d, 11, 16, TEMP_STYLE, DIGIT_OPTS));
+  const tempMinus = glyph('-', 8, 16, { ...TEMP_STYLE, padX: 0.2 }, DIGIT_OPTS);
   const weatherIcons = Array.from({ length: 11 }, (_, i) => makeWeatherIcon(i));
   const arcSize = 108;
   const stepsArc = makeArc(arcSize, 43, 6, [
@@ -327,10 +335,13 @@ function buildGlyphAssets() {
     stepsDigits,
     mediumDigits,
     minusSign,
+    tempDigits,
+    tempMinus,
     weatherIcons,
     blankStep: blankImage(12, 18),
     blankSteps: blankImage(13, 22),
     blankMedium: blankImage(15, 20),
+    blankTemp: blankImage(11, 16),
     stepsArc,
     heartArc,
     registeredFonts: registered,
