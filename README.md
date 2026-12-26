@@ -28,7 +28,7 @@
 | [release/Rem_Crystal_Reverie_GT2_46mm.hwt](release/Rem_Crystal_Reverie_GT2_46mm.hwt) | 637,971 | `88087BB04205400BD6AC2F38F1A520CD3D02DFE5649A26E2C8D55D6D6E98BDA2` |
 | [release/Rem_Crystal_Reverie_preview.png](release/Rem_Crystal_Reverie_preview.png) | 1,037,206 | `7161A3705A0B497FE11ABE195F4D8D61D712F0E531F783B42F7373CD761EEA08` |
 | [release/Rem_Crystal_Reverie_preview_454.png](release/Rem_Crystal_Reverie_preview_454.png) | 278,145 | `1F9C3F5A6B72940339FCD18919410819943B1928F8188968C0570448B016DCA5` |
-| [release/README.md](release/README.md) | 9,785 | `750E27EED3B1B0D03747FDE778ADD1950716B8E208C2805EBD58FB14AD73AA3D` |
+| [release/README.md](release/README.md) | 9,915 | `1D0B5BDE23619EF1C3ABF6DAECF8A2CB6B06FF0A85D96EDD8B34038BDA36BA34` |
 | [release/manifest.json](release/manifest.json) | 2,276 | 见 `release/SHA256SUMS.txt` |
 
 `dist/` 为本地构建输出目录（与 `release/` 字节一致），不纳入仓库；在本地执行 `npm run build` 会重新生成。`release/SHA256SUMS.txt` 覆盖上述 5 个文件。
