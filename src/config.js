@@ -99,19 +99,19 @@ const LAYOUT = Object.freeze({
     number: Object.freeze({ x: 366, y: 240, w: 45, h: 20, cellW: 15, cellH: 20, places: 3 }),
     label: Object.freeze({ x: 388, y: 270, text: '心率' }),
   }),
-  // Bottom-left live weather inside a small circle (centre 160,406, R=28):
+  // Bottom-left live weather inside a small glass circle (centre 160,404, R=28):
   // temperature (value 4) + static ℃ + icon (value 53).
   weather: Object.freeze({
-    widget: Object.freeze({ x: 126, y: 372, w: 68, h: 68 }),
-    temp: Object.freeze({ x: 138, y: 391, w: 30, h: 20, cellW: 15, cellH: 20, places: 2 }),
-    degree: Object.freeze({ x: 172, y: 402 }),
-    icon: Object.freeze({ x: 150, y: 408, w: 20, h: 20 }),
+    widget: Object.freeze({ x: 126, y: 370, w: 68, h: 68 }),
+    temp: Object.freeze({ x: 168, y: 384, w: 30, h: 20, cellW: 15, cellH: 20, places: 2 }),
+    degree: Object.freeze({ x: 173, y: 396 }),
+    icon: Object.freeze({ x: 150, y: 404, w: 20, h: 20 }),
   }),
-  // Bottom-right battery percentage inside a small circle (centre 256,406, R=28).
+  // Bottom-right battery percentage inside a small glass circle (centre 256,404, R=28).
   battery: Object.freeze({
-    widget: Object.freeze({ x: 222, y: 372, w: 68, h: 68 }),
-    number: Object.freeze({ x: 231, y: 396, w: 36, h: 18, cellW: 12, cellH: 18, places: 3 }),
-    percent: Object.freeze({ x: 267, y: 396, w: 10, h: 18 }),
+    widget: Object.freeze({ x: 222, y: 370, w: 68, h: 68 }),
+    number: Object.freeze({ x: 232, y: 395, w: 36, h: 18, cellW: 12, cellH: 18, places: 3 }),
+    percent: Object.freeze({ x: 268, y: 395, w: 10, h: 18 }),
   }),
 });
 

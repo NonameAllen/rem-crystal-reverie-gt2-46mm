@@ -396,45 +396,92 @@ function drawFootprintsIcon(g, cx, cy, size = 14) {
   g.restore();
 }
 
-// Smaller circular glass ring for the bottom-left weather and bottom-right
-// battery readouts (R=28, stroke 4.5, outer rim R+3.5, ticks to R+5.5).
-function drawMiniCircle(g, cx, cy, R = 28, lineWidth = 4.5) {
+// Elegant frosted-glass medallion for the bottom-left weather and bottom-right
+// battery readouts: thin luminous conic ring, light glass fill, hairline inner
+// ring, two specular arcs and four tiny crystal accents (no heavy ticks).
+function drawMiniCircle(g, cx, cy, R = 28) {
   g.save();
-  const grad = g.createRadialGradient(cx, cy, 4, cx, cy, R + 5);
-  grad.addColorStop(0, 'rgba(9, 28, 80, 0.80)');
-  grad.addColorStop(0.6, 'rgba(8, 25, 72, 0.68)');
-  grad.addColorStop(0.86, 'rgba(12, 38, 100, 0.34)');
-  grad.addColorStop(1, 'rgba(10, 30, 80, 0)');
-  g.fillStyle = grad;
-  g.beginPath();
-  g.arc(cx, cy, R + 5, 0, Math.PI * 2);
-  g.fill();
-  // Main ring track.
-  g.strokeStyle = 'rgba(214, 245, 255, 0.78)';
-  g.lineWidth = lineWidth;
+  // Soft outer glow so the ring lifts off the bright artwork.
+  g.save();
+  g.shadowColor = 'rgba(95, 195, 255, 0.8)';
+  g.shadowBlur = 7;
+  g.strokeStyle = 'rgba(160, 230, 255, 0.22)';
+  g.lineWidth = 3.2;
   g.beginPath();
   g.arc(cx, cy, R, 0, Math.PI * 2);
   g.stroke();
-  // Inner icy highlight.
-  g.strokeStyle = 'rgba(255, 255, 255, 0.30)';
-  g.lineWidth = 1;
+  g.restore();
+
+  // Light frosted fill (keeps digits readable without a heavy dark blob).
+  const fill = g.createRadialGradient(cx, cy, R * 0.15, cx, cy, R + 3);
+  fill.addColorStop(0, 'rgba(8, 24, 64, 0.56)');
+  fill.addColorStop(0.62, 'rgba(8, 24, 64, 0.44)');
+  fill.addColorStop(0.88, 'rgba(12, 38, 100, 0.18)');
+  fill.addColorStop(1, 'rgba(10, 30, 80, 0)');
+  g.fillStyle = fill;
   g.beginPath();
-  g.arc(cx, cy, R - lineWidth * 0.28, 0, Math.PI * 2);
-  g.stroke();
-  // Thin outer rim and 12 small ticks.
-  g.strokeStyle = 'rgba(190, 236, 255, 0.52)';
-  g.lineWidth = 0.9;
+  g.arc(cx, cy, R + 3, 0, Math.PI * 2);
+  g.fill();
+
+  // Inner hairline.
+  g.strokeStyle = 'rgba(220, 246, 255, 0.22)';
+  g.lineWidth = 0.8;
   g.beginPath();
-  g.arc(cx, cy, R + 3.5, 0, Math.PI * 2);
+  g.arc(cx, cy, R - 4.2, 0, Math.PI * 2);
   g.stroke();
-  for (let i = 0; i < 12; i++) {
-    const a = (i * 30 - 90) * DEG;
-    g.strokeStyle = i % 3 === 0 ? 'rgba(220, 248, 255, 0.72)' : 'rgba(180, 232, 255, 0.42)';
-    g.lineWidth = i % 3 === 0 ? 1 : 0.7;
+
+  // Main luminous ring with a white/ice-blue/violet conic gradient.
+  const ring = g.createConicGradient(-Math.PI * 0.75, cx, cy);
+  ring.addColorStop(0.00, '#ffffff');
+  ring.addColorStop(0.16, '#a8e9ff');
+  ring.addColorStop(0.36, '#7fb8ff');
+  ring.addColorStop(0.56, '#cbb4ff');
+  ring.addColorStop(0.76, '#8fe6ff');
+  ring.addColorStop(1.00, '#ffffff');
+  g.save();
+  g.strokeStyle = ring;
+  g.lineWidth = 2.2;
+  g.lineCap = 'round';
+  g.shadowColor = 'rgba(110, 210, 255, 0.85)';
+  g.shadowBlur = 5;
+  g.beginPath();
+  g.arc(cx, cy, R, 0, Math.PI * 2);
+  g.stroke();
+  g.restore();
+
+  // Upper-left specular arc and lower-right cyan reflection.
+  g.save();
+  g.lineCap = 'round';
+  g.strokeStyle = 'rgba(255, 255, 255, 0.78)';
+  g.lineWidth = 1.5;
+  g.beginPath();
+  g.arc(cx, cy, R - 1.3, -Math.PI * 0.82, -Math.PI * 0.55);
+  g.stroke();
+  g.strokeStyle = 'rgba(160, 230, 255, 0.46)';
+  g.lineWidth = 1.1;
+  g.beginPath();
+  g.arc(cx, cy, R - 1.2, Math.PI * 0.12, Math.PI * 0.36);
+  g.stroke();
+  g.restore();
+
+  // Four tiny diamond accents at the cardinal points.
+  for (const a of [-Math.PI / 2, 0, Math.PI / 2, Math.PI]) {
+    const px = cx + Math.cos(a) * R;
+    const py = cy + Math.sin(a) * R;
+    g.save();
+    g.translate(px, py);
+    g.rotate(a);
+    g.fillStyle = 'rgba(255, 255, 255, 0.86)';
+    g.shadowColor = 'rgba(120, 215, 255, 0.9)';
+    g.shadowBlur = 3;
     g.beginPath();
-    g.moveTo(cx + Math.cos(a) * (R + 3.5), cy + Math.sin(a) * (R + 3.5));
-    g.lineTo(cx + Math.cos(a) * (R + (i % 3 === 0 ? 5.8 : 5.0)), cy + Math.sin(a) * (R + (i % 3 === 0 ? 5.8 : 5.0)));
-    g.stroke();
+    g.moveTo(0, -1.9);
+    g.lineTo(1.6, 0);
+    g.lineTo(0, 1.9);
+    g.lineTo(-1.6, 0);
+    g.closePath();
+    g.fill();
+    g.restore();
   }
   g.restore();
 }
@@ -461,8 +508,8 @@ function composeBackground(bgImage) {
   // Circular ring widgets (live arcs + numbers are drawn by the watch).
   glassDisc(g, LAYOUT.steps.cx, LAYOUT.steps.cy, 54, LAYOUT.steps.radius);
   glassDisc(g, LAYOUT.heart.cx, LAYOUT.heart.cy, 54, LAYOUT.heart.radius);
-  drawMiniCircle(g, LAYOUT.weather.widget.x + LAYOUT.weather.widget.w / 2, LAYOUT.weather.widget.y + LAYOUT.weather.widget.h / 2, 28, 4.5);
-  drawMiniCircle(g, LAYOUT.battery.widget.x + LAYOUT.battery.widget.w / 2, LAYOUT.battery.widget.y + LAYOUT.battery.widget.h / 2, 28, 4.5);
+  drawMiniCircle(g, LAYOUT.weather.widget.x + LAYOUT.weather.widget.w / 2, LAYOUT.weather.widget.y + LAYOUT.weather.widget.h / 2, 28);
+  drawMiniCircle(g, LAYOUT.battery.widget.x + LAYOUT.battery.widget.w / 2, LAYOUT.battery.widget.y + LAYOUT.battery.widget.h / 2, 28);
 
   // Simple icons + Chinese labels inside each ring (no STEPS/BPM, no boxes).
   drawFootprintsIcon(g, LAYOUT.steps.cx, LAYOUT.steps.cy - 22, 14);

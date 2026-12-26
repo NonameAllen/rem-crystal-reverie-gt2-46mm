@@ -1,6 +1,6 @@
 {
   "reportVersion": 1,
-  "generatedAt": "2026-12-26T02:13:59.950Z",
+  "generatedAt": "2026-12-26T02:47:18.483Z",
   "project": "Rem Crystal Reverie — Huawei Watch GT2 46mm watch face",
   "device": {
     "screenCode": "HWHD02",
@@ -29,8 +29,8 @@
   },
   "artifact": {
     "path": "dist/Rem_Crystal_Reverie_GT2_46mm.hwt",
-    "bytes": 635456,
-    "sha256": "31E079F02F0D107372FE6BFCE91ABBB615E8151B944357C1B63C01B10C6D306F"
+    "bytes": 637971,
+    "sha256": "88087BB04205400BD6AC2F38F1A520CD3D02DFE5649A26E2C8D55D6D6E98BDA2"
   },
   "summary": {
     "passed": 40,
@@ -46,8 +46,8 @@
       "status": "PASS",
       "details": {
         "path": "dist\\Rem_Crystal_Reverie_GT2_46mm.hwt",
-        "bytes": 635456,
-        "sha256": "31E079F02F0D107372FE6BFCE91ABBB615E8151B944357C1B63C01B10C6D306F"
+        "bytes": 637971,
+        "sha256": "88087BB04205400BD6AC2F38F1A520CD3D02DFE5649A26E2C8D55D6D6E98BDA2"
       }
     },
     {
@@ -55,7 +55,7 @@
       "title": "HWT is a real archive, not an image renamed to .hwt",
       "status": "PASS",
       "details": {
-        "bytes": 635456
+        "bytes": 637971
       }
     },
     {
@@ -92,8 +92,8 @@
         },
         {
           "name": "com.huawei.watchface",
-          "bytes": 659007,
-          "compressedBytes": 385022,
+          "bytes": 662047,
+          "compressedBytes": 387695,
           "method": "deflate"
         },
         {
@@ -104,20 +104,20 @@
         },
         {
           "name": "preview/cover.jpg",
-          "bytes": 193955,
-          "compressedBytes": 191389,
+          "bytes": 193826,
+          "compressedBytes": 191275,
           "method": "deflate"
         },
         {
           "name": "preview/icon_small.jpg",
-          "bytes": 58606,
-          "compressedBytes": 58062,
+          "bytes": 58504,
+          "compressedBytes": 58016,
           "method": "deflate"
         },
         {
           "name": "hashCode",
           "bytes": 129,
-          "compressedBytes": 85,
+          "compressedBytes": 87,
           "method": "deflate"
         }
       ]
@@ -178,8 +178,8 @@
         "layoutBytes": 1147,
         "pictures": 94,
         "tableBytes": 752,
-        "dataBytes": 657092,
-        "largestPictureBytes": 427168,
+        "dataBytes": 660132,
+        "largestPictureBytes": 429744,
         "preamble": "5555555501000001",
         "preambleVariant": "editor-55-family"
       }
@@ -213,8 +213,8 @@
         "width": 250,
         "height": 250,
         "format": "ARGB8888",
-        "meanLuminance": 105.7,
-        "luminanceStdDev": 71.32,
+        "meanLuminance": 105.75,
+        "luminanceStdDev": 71.09,
         "opaqueFraction": 1
       }
     },
@@ -463,8 +463,8 @@
         {
           "name": "battery",
           "source": 9,
-          "x": 231,
-          "y": 396,
+          "x": 232,
+          "y": 395,
           "w": 36,
           "h": 18,
           "places": 3,
@@ -480,8 +480,8 @@
         {
           "name": "temperature",
           "source": 4,
-          "x": 138,
-          "y": 391,
+          "x": 168,
+          "y": 384,
           "w": 30,
           "h": 20,
           "places": 2,
@@ -582,7 +582,7 @@
           "childLayers": 1,
           "rect": {
             "x": 222,
-            "y": 372,
+            "y": 370,
             "w": 68,
             "h": 68
           },
@@ -598,7 +598,7 @@
           "childLayers": 2,
           "rect": {
             "x": 126,
-            "y": 372,
+            "y": 370,
             "w": 68,
             "h": 68
           },
@@ -644,9 +644,9 @@
       "title": "Encoded picture data is below the conservative GT2 690 KiB body budget",
       "status": "PASS",
       "details": {
-        "bodyBytes": 657092,
+        "bodyBytes": 660132,
         "limitBytes": 706560,
-        "marginBytes": 49468
+        "marginBytes": 46428
       }
     },
     {
@@ -655,7 +655,7 @@
       "status": "PASS",
       "details": {
         "largestPicture": "002",
-        "bytes": 427168,
+        "bytes": 429744,
         "limitBytes": 702464
       }
     },
@@ -664,7 +664,7 @@
       "title": "HWT file is below 800 KiB",
       "status": "PASS",
       "details": {
-        "bytes": 635456
+        "bytes": 637971
       }
     },
     {
@@ -672,7 +672,7 @@
       "title": "hashCode matches uppercase SHA-256 of description.xml and com.huawei.watchface",
       "status": "PASS",
       "details": {
-        "hashCode": "2458C60D98A5701ACB1A03E234C662120C30CF6B7B768F28E132994924DF366B,EBE4F9D1E2AFEC81BB50037B66EABEAADF475015B927E62F8D786DD175D383E6"
+        "hashCode": "2458C60D98A5701ACB1A03E234C662120C30CF6B7B768F28E132994924DF366B,7F653AB912FC1FD22F5E7838B72AFDF833B0C156339D1C6D49E888981E396F18"
       }
     },
     {
@@ -700,10 +700,10 @@
       "details": {
         "width": 960,
         "height": 960,
-        "meanLuminance": 103.34,
-        "luminanceStdDev": 76.58,
-        "brightFraction": 0.306,
-        "sampledColors": 4590,
+        "meanLuminance": 103.39,
+        "luminanceStdDev": 76.29,
+        "brightFraction": 0.303,
+        "sampledColors": 4632,
         "label": "cover"
       }
     },
@@ -714,10 +714,10 @@
       "details": {
         "width": 390,
         "height": 390,
-        "meanLuminance": 103.35,
-        "luminanceStdDev": 76.24,
-        "brightFraction": 0.305,
-        "sampledColors": 3716,
+        "meanLuminance": 103.4,
+        "luminanceStdDev": 75.96,
+        "brightFraction": 0.303,
+        "sampledColors": 3778,
         "label": "icon"
       }
     },
@@ -728,10 +728,10 @@
       "details": {
         "width": 960,
         "height": 960,
-        "meanLuminance": 107.54,
-        "luminanceStdDev": 72.26,
-        "brightFraction": 0.312,
-        "sampledColors": 4196,
+        "meanLuminance": 107.59,
+        "luminanceStdDev": 71.95,
+        "brightFraction": 0.31,
+        "sampledColors": 4231,
         "label": "Rem_Crystal_Reverie_preview.png"
       }
     },
@@ -742,10 +742,10 @@
       "details": {
         "width": 454,
         "height": 454,
-        "meanLuminance": 107.54,
-        "luminanceStdDev": 72.91,
-        "brightFraction": 0.313,
-        "sampledColors": 3562,
+        "meanLuminance": 107.6,
+        "luminanceStdDev": 72.59,
+        "brightFraction": 0.31,
+        "sampledColors": 3624,
         "label": "Rem_Crystal_Reverie_preview_454.png"
       }
     },
