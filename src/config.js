@@ -45,7 +45,7 @@ const SAMPLE = Object.freeze({
   heart: 72,
   battery: 78,
   temperature: 18,
-  weather: 1, // value 53 icon index (1-2 sun, 5-6 rain, else cloud)
+  weather: 4, // value 53 icon index (1-2 sun -> 晴, 3-4 partly cloudy -> 多云, 5-6 rain, else cloud -> 阴)
 });
 
 const PALETTE = Object.freeze({
@@ -103,15 +103,20 @@ const LAYOUT = Object.freeze({
   // temperature (value 4) + static ℃ + icon (value 53).
   weather: Object.freeze({
     widget: Object.freeze({ x: 126, y: 370, w: 68, h: 68 }),
-    temp: Object.freeze({ x: 168, y: 384, w: 30, h: 20, cellW: 15, cellH: 20, places: 2 }),
-    degree: Object.freeze({ x: 173, y: 396 }),
-    icon: Object.freeze({ x: 150, y: 404, w: 20, h: 20 }),
+    // Top -> bottom: weather icon, temperature + ℃, weather text.
+    icon: Object.freeze({ x: 151, y: 380, w: 18, h: 18 }),
+    temp: Object.freeze({ x: 168, y: 398, w: 30, h: 20, cellW: 15, cellH: 20, places: 2 }),
+    degree: Object.freeze({ x: 173, y: 409 }),
+    // GT2 HWT has no weather-condition text value code; this label is static
+    // background text (default 多云), while icon and temperature are live.
+    condition: Object.freeze({ x: 160, y: 422, text: '多云' }),
   }),
   // Bottom-right battery percentage inside a small glass circle (centre 256,404, R=28).
   battery: Object.freeze({
     widget: Object.freeze({ x: 222, y: 370, w: 68, h: 68 }),
-    number: Object.freeze({ x: 232, y: 395, w: 36, h: 18, cellW: 12, cellH: 18, places: 3 }),
-    percent: Object.freeze({ x: 268, y: 395, w: 10, h: 18 }),
+    number: Object.freeze({ x: 232, y: 403, w: 36, h: 18, cellW: 12, cellH: 18, places: 3 }),
+    percent: Object.freeze({ x: 268, y: 403, w: 10, h: 18 }),
+    icon: Object.freeze({ cx: 256, cy: 395 }),
   }),
 });
 

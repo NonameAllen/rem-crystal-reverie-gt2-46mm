@@ -486,6 +486,44 @@ function drawMiniCircle(g, cx, cy, R = 28) {
   g.restore();
 }
 
+// Static battery icon shown above the live percentage inside the battery ring.
+function drawBatteryIcon(g, cx, cy) {
+  g.save();
+  g.translate(cx, cy);
+  g.lineJoin = 'round';
+  g.lineCap = 'round';
+  // Terminal nub on the right.
+  g.shadowColor = 'rgba(110, 210, 255, 0.85)';
+  g.shadowBlur = 4;
+  g.fillStyle = 'rgba(225, 248, 255, 0.95)';
+  g.strokeStyle = 'rgba(4, 14, 38, 0.92)';
+  g.lineWidth = 1.4;
+  g.beginPath();
+  g.roundRect(9.0, -2.6, 3.0, 5.2, 1.1);
+  g.stroke();
+  g.fill();
+  // Battery body (dark glass fill + bright icy outline).
+  g.fillStyle = 'rgba(8, 24, 64, 0.78)';
+  g.strokeStyle = 'rgba(225, 248, 255, 0.96)';
+  g.lineWidth = 1.7;
+  g.beginPath();
+  g.roundRect(-11.5, -5.2, 20.0, 10.4, 2.4);
+  g.stroke();
+  g.fill();
+  g.shadowBlur = 0;
+  // Three filled level bars.
+  const grad = g.createLinearGradient(0, -3, 0, 3);
+  grad.addColorStop(0, '#ffffff');
+  grad.addColorStop(1, '#7fe0ff');
+  g.fillStyle = grad;
+  for (let i = 0; i < 3; i++) {
+    g.beginPath();
+    g.roundRect(-8.6 + i * 5.4, -2.7, 3.8, 5.4, 0.9);
+    g.fill();
+  }
+  g.restore();
+}
+
 // Draw the complete static art layer on a 454 x 454 canvas.
 // The supplied background is clean (no baked UI), so no old-UI masking is
 // needed; only subtle auras, glass rings, simple icons and labels are added.
@@ -510,6 +548,7 @@ function composeBackground(bgImage) {
   glassDisc(g, LAYOUT.heart.cx, LAYOUT.heart.cy, 54, LAYOUT.heart.radius);
   drawMiniCircle(g, LAYOUT.weather.widget.x + LAYOUT.weather.widget.w / 2, LAYOUT.weather.widget.y + LAYOUT.weather.widget.h / 2, 28);
   drawMiniCircle(g, LAYOUT.battery.widget.x + LAYOUT.battery.widget.w / 2, LAYOUT.battery.widget.y + LAYOUT.battery.widget.h / 2, 28);
+  drawBatteryIcon(g, LAYOUT.battery.icon.cx, LAYOUT.battery.icon.cy);
 
   // Simple icons + Chinese labels inside each ring (no STEPS/BPM, no boxes).
   drawFootprintsIcon(g, LAYOUT.steps.cx, LAYOUT.steps.cy - 22, 14);
@@ -524,6 +563,12 @@ function composeBackground(bgImage) {
   // Static marks: ℃, time colon, date slash, battery percent.
   drawFloatingText(g, '℃', LAYOUT.weather.degree.x, LAYOUT.weather.degree.y, {
     font: '700 15px "Microsoft YaHei", "Segoe UI", sans-serif', outline: 2.2, glowBlur: 2.5,
+  });
+  // Weather condition text is static background text (default 多云); GT2 HWT
+  // has no weather-text value code, so icon and temperature are live while the
+  // text label stays fixed.
+  drawFloatingText(g, LAYOUT.weather.condition.text, LAYOUT.weather.condition.x, LAYOUT.weather.condition.y, {
+    font: '700 10px "Microsoft YaHei", "Segoe UI", sans-serif', outline: 2.0, glowBlur: 1.8,
   });
   drawStaticTimeColon(g);
   drawStaticDateSlash(g);

@@ -581,8 +581,8 @@ console.log('=== Rem Crystal Reverie — independent HWT verification ===');
     evidenceAvailable: 'ZIP/binary/RLE/layout/picture/preview checks only; true firmware acceptance and live sensor updates must be confirmed on hardware.',
   });
   warn('feature.weather', 'Weather layers use live value codes 4/53, but data depends on phone weather sync and is not device-verified', {
-    reason: 'Temperature (value 4) and weather icon (value 53, 11 images) are now live HWT layers in a data_type 21 container. They depend on the phone/Huawei Health syncing weather data to the watch; no weather condition text code is known, so only the icon is shown.',
-    affectedRegion: 'bottom-left live temperature + static ℃ + live weather icon (value 4/53); background is clean user artwork with no old weather text.',
+    reason: 'Temperature (value 4) and weather icon (value 53, 11 images) are live HWT layers in a data_type 21 container. They depend on the phone/Huawei Health syncing weather data to the watch. No weather-text value code is known, so the bottom weather condition text (default 多云) is static background text; the battery icon above the live percentage is also a static background icon.',
+    affectedRegion: 'bottom-left circle (top->bottom): live weather icon (53), live temperature (4) + static ℃, static weather text 多云; bottom-right circle: static battery icon + live battery percentage (9) + static %.',
   });
 
   writeSummary();
@@ -613,7 +613,7 @@ function writeSummary() {
       'No physical GT2 46mm or Android phone test was possible; format-level checks passed but real-device acceptance is unverified.',
       'GT2 42mm (HWHD01, 390x390) is a different device and must not use this file.',
       'GT2e/GT2 Pro compatibility is likely by screen code but not separately tested here.',
-      'Temperature (value 4) and weather icon (value 53, 11 pictures) are live HWT layers in a data_type 21 container, but their values depend on the phone/Huawei Health syncing weather data to the watch and are not verified on a physical GT2 46mm. No condition-text value code is known, so the live weather indicator is the icon.',
+      'Temperature (value 4) and weather icon (value 53, 11 pictures) are live HWT layers in a data_type 21 container, but their values depend on the phone/Huawei Health syncing weather data to the watch and are not verified on a physical GT2 46mm. No weather-text value code is known, so the condition text 多云 is static background text; the battery icon is also static background art while the battery percentage is live (value 9).',
       'Reference editor README states 454x454 faces match Theme Studio output but were never tried on a device; this project inherits that limitation.',
       'Month (51) and weekday (52) now use the real GT2-family indexing verified in external samples: 13 month images (index 1..12) and 8 weekday images (index 1..7 = Mon..Sun). The actual device rendering still needs confirmation on hardware.',
       'Steps/heart/battery numbers use align=1 with transparent default pictures and 5/3/3 places; temperature uses align=2 with a minus picture. Centering/leading-place behavior should be confirmed on hardware.',

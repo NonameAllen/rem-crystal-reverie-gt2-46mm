@@ -1,6 +1,6 @@
 {
   "reportVersion": 1,
-  "generatedAt": "2026-12-26T02:47:18.483Z",
+  "generatedAt": "2026-12-26T02:57:55.937Z",
   "project": "Rem Crystal Reverie — Huawei Watch GT2 46mm watch face",
   "device": {
     "screenCode": "HWHD02",
@@ -29,8 +29,8 @@
   },
   "artifact": {
     "path": "dist/Rem_Crystal_Reverie_GT2_46mm.hwt",
-    "bytes": 637971,
-    "sha256": "88087BB04205400BD6AC2F38F1A520CD3D02DFE5649A26E2C8D55D6D6E98BDA2"
+    "bytes": 639959,
+    "sha256": "5F314893BDCCA1187586E86BE1BDCB9DD538F8721FDA81DAC06A58E8C8C0E7FA"
   },
   "summary": {
     "passed": 40,
@@ -46,8 +46,8 @@
       "status": "PASS",
       "details": {
         "path": "dist\\Rem_Crystal_Reverie_GT2_46mm.hwt",
-        "bytes": 637971,
-        "sha256": "88087BB04205400BD6AC2F38F1A520CD3D02DFE5649A26E2C8D55D6D6E98BDA2"
+        "bytes": 639959,
+        "sha256": "5F314893BDCCA1187586E86BE1BDCB9DD538F8721FDA81DAC06A58E8C8C0E7FA"
       }
     },
     {
@@ -55,7 +55,7 @@
       "title": "HWT is a real archive, not an image renamed to .hwt",
       "status": "PASS",
       "details": {
-        "bytes": 637971
+        "bytes": 639959
       }
     },
     {
@@ -92,8 +92,8 @@
         },
         {
           "name": "com.huawei.watchface",
-          "bytes": 662047,
-          "compressedBytes": 387695,
+          "bytes": 661887,
+          "compressedBytes": 388566,
           "method": "deflate"
         },
         {
@@ -104,14 +104,14 @@
         },
         {
           "name": "preview/cover.jpg",
-          "bytes": 193826,
-          "compressedBytes": 191275,
+          "bytes": 194730,
+          "compressedBytes": 192191,
           "method": "deflate"
         },
         {
           "name": "preview/icon_small.jpg",
-          "bytes": 58504,
-          "compressedBytes": 58016,
+          "bytes": 58701,
+          "compressedBytes": 58217,
           "method": "deflate"
         },
         {
@@ -178,8 +178,8 @@
         "layoutBytes": 1147,
         "pictures": 94,
         "tableBytes": 752,
-        "dataBytes": 660132,
-        "largestPictureBytes": 429744,
+        "dataBytes": 659972,
+        "largestPictureBytes": 431120,
         "preamble": "5555555501000001",
         "preambleVariant": "editor-55-family"
       }
@@ -213,8 +213,8 @@
         "width": 250,
         "height": 250,
         "format": "ARGB8888",
-        "meanLuminance": 105.75,
-        "luminanceStdDev": 71.09,
+        "meanLuminance": 105.93,
+        "luminanceStdDev": 71.11,
         "opaqueFraction": 1
       }
     },
@@ -464,7 +464,7 @@
           "name": "battery",
           "source": 9,
           "x": 232,
-          "y": 395,
+          "y": 403,
           "w": 36,
           "h": 18,
           "places": 3,
@@ -481,7 +481,7 @@
           "name": "temperature",
           "source": 4,
           "x": 168,
-          "y": 384,
+          "y": 398,
           "w": 30,
           "h": 20,
           "places": 2,
@@ -644,9 +644,9 @@
       "title": "Encoded picture data is below the conservative GT2 690 KiB body budget",
       "status": "PASS",
       "details": {
-        "bodyBytes": 660132,
+        "bodyBytes": 659972,
         "limitBytes": 706560,
-        "marginBytes": 46428
+        "marginBytes": 46588
       }
     },
     {
@@ -655,7 +655,7 @@
       "status": "PASS",
       "details": {
         "largestPicture": "002",
-        "bytes": 429744,
+        "bytes": 431120,
         "limitBytes": 702464
       }
     },
@@ -664,7 +664,7 @@
       "title": "HWT file is below 800 KiB",
       "status": "PASS",
       "details": {
-        "bytes": 637971
+        "bytes": 639959
       }
     },
     {
@@ -672,7 +672,7 @@
       "title": "hashCode matches uppercase SHA-256 of description.xml and com.huawei.watchface",
       "status": "PASS",
       "details": {
-        "hashCode": "2458C60D98A5701ACB1A03E234C662120C30CF6B7B768F28E132994924DF366B,7F653AB912FC1FD22F5E7838B72AFDF833B0C156339D1C6D49E888981E396F18"
+        "hashCode": "2458C60D98A5701ACB1A03E234C662120C30CF6B7B768F28E132994924DF366B,2837EF39ABAEDC4B43D94053172827DD9AEADC46797BABA3D80F51C416853D0C"
       }
     },
     {
@@ -700,10 +700,10 @@
       "details": {
         "width": 960,
         "height": 960,
-        "meanLuminance": 103.39,
-        "luminanceStdDev": 76.29,
-        "brightFraction": 0.303,
-        "sampledColors": 4632,
+        "meanLuminance": 103.61,
+        "luminanceStdDev": 76.31,
+        "brightFraction": 0.304,
+        "sampledColors": 4572,
         "label": "cover"
       }
     },
@@ -714,10 +714,10 @@
       "details": {
         "width": 390,
         "height": 390,
-        "meanLuminance": 103.4,
-        "luminanceStdDev": 75.96,
-        "brightFraction": 0.303,
-        "sampledColors": 3778,
+        "meanLuminance": 103.61,
+        "luminanceStdDev": 75.97,
+        "brightFraction": 0.304,
+        "sampledColors": 3738,
         "label": "icon"
       }
     },
@@ -728,10 +728,10 @@
       "details": {
         "width": 960,
         "height": 960,
-        "meanLuminance": 107.59,
+        "meanLuminance": 107.81,
         "luminanceStdDev": 71.95,
-        "brightFraction": 0.31,
-        "sampledColors": 4231,
+        "brightFraction": 0.311,
+        "sampledColors": 4262,
         "label": "Rem_Crystal_Reverie_preview.png"
       }
     },
@@ -742,10 +742,10 @@
       "details": {
         "width": 454,
         "height": 454,
-        "meanLuminance": 107.6,
-        "luminanceStdDev": 72.59,
-        "brightFraction": 0.31,
-        "sampledColors": 3624,
+        "meanLuminance": 107.81,
+        "luminanceStdDev": 72.62,
+        "brightFraction": 0.312,
+        "sampledColors": 3633,
         "label": "Rem_Crystal_Reverie_preview_454.png"
       }
     },
@@ -763,8 +763,8 @@
       "title": "Weather layers use live value codes 4/53, but data depends on phone weather sync and is not device-verified",
       "status": "WARN",
       "details": {
-        "reason": "Temperature (value 4) and weather icon (value 53, 11 images) are now live HWT layers in a data_type 21 container. They depend on the phone/Huawei Health syncing weather data to the watch; no weather condition text code is known, so only the icon is shown.",
-        "affectedRegion": "bottom-left live temperature + static ℃ + live weather icon (value 4/53); background is clean user artwork with no old weather text."
+        "reason": "Temperature (value 4) and weather icon (value 53, 11 images) are live HWT layers in a data_type 21 container. They depend on the phone/Huawei Health syncing weather data to the watch. No weather-text value code is known, so the bottom weather condition text (default 多云) is static background text; the battery icon above the live percentage is also a static background icon.",
+        "affectedRegion": "bottom-left circle (top->bottom): live weather icon (53), live temperature (4) + static ℃, static weather text 多云; bottom-right circle: static battery icon + live battery percentage (9) + static %."
       }
     }
   ],
@@ -772,7 +772,7 @@
     "No physical GT2 46mm or Android phone test was possible; format-level checks passed but real-device acceptance is unverified.",
     "GT2 42mm (HWHD01, 390x390) is a different device and must not use this file.",
     "GT2e/GT2 Pro compatibility is likely by screen code but not separately tested here.",
-    "Temperature (value 4) and weather icon (value 53, 11 pictures) are live HWT layers in a data_type 21 container, but their values depend on the phone/Huawei Health syncing weather data to the watch and are not verified on a physical GT2 46mm. No condition-text value code is known, so the live weather indicator is the icon.",
+    "Temperature (value 4) and weather icon (value 53, 11 pictures) are live HWT layers in a data_type 21 container, but their values depend on the phone/Huawei Health syncing weather data to the watch and are not verified on a physical GT2 46mm. No weather-text value code is known, so the condition text 多云 is static background text; the battery icon is also static background art while the battery percentage is live (value 9).",
     "Reference editor README states 454x454 faces match Theme Studio output but were never tried on a device; this project inherits that limitation.",
     "Month (51) and weekday (52) now use the real GT2-family indexing verified in external samples: 13 month images (index 1..12) and 8 weekday images (index 1..7 = Mon..Sun). The actual device rendering still needs confirmation on hardware.",
     "Steps/heart/battery numbers use align=1 with transparent default pictures and 5/3/3 places; temperature uses align=2 with a minus picture. Centering/leading-place behavior should be confirmed on hardware.",

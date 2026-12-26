@@ -1,6 +1,6 @@
 {
   "project": "Rem Crystal Reverie - Huawei Watch GT2 46mm watch face",
-  "builtAt": "2026-12-26T02:47:18.229Z",
+  "builtAt": "2026-12-26T02:57:55.719Z",
   "buildHost": {
     "node": "v24.14.1",
     "platform": "win32",
@@ -33,8 +33,8 @@
   },
   "output": {
     "hwt": "Rem_Crystal_Reverie_GT2_46mm.hwt",
-    "hwtBytes": 637971,
-    "hwtSha256": "88087BB04205400BD6AC2F38F1A520CD3D02DFE5649A26E2C8D55D6D6E98BDA2"
+    "hwtBytes": 639959,
+    "hwtSha256": "5F314893BDCCA1187586E86BE1BDCB9DD538F8721FDA81DAC06A58E8C8C0E7FA"
   },
   "inputs": {
     "background": "input/background_clean_1254.png",
@@ -49,9 +49,9 @@
   "compression": {
     "backgroundFlattenTolerance": 16,
     "thumbnailFlattenTolerance": 48,
-    "backgroundPackedBytes": 429752,
-    "totalPictureBytesIncludingTable": 660876,
-    "bodyBytes": 660884,
+    "backgroundPackedBytes": 431128,
+    "totalPictureBytesIncludingTable": 660716,
+    "bodyBytes": 660724,
     "largestPictures": [
       {
         "index": 2,
@@ -59,7 +59,7 @@
         "w": 454,
         "h": 454,
         "format": "ARGB8888",
-        "packedBytes": 429752
+        "packedBytes": 431128
       },
       {
         "index": 1,
@@ -67,7 +67,7 @@
         "w": 250,
         "h": 250,
         "format": "ARGB8888",
-        "packedBytes": 77524
+        "packedBytes": 77884
       },
       {
         "index": 89,
@@ -169,7 +169,7 @@
     "heart": 72,
     "battery": 78,
     "temperature": 18,
-    "weather": 1
+    "weather": 4
   },
   "layers": [
     {
@@ -277,7 +277,7 @@
       "kind": "number",
       "source": 9,
       "x": 232,
-      "y": 395,
+      "y": 403,
       "w": 36,
       "h": 18
     },
@@ -285,8 +285,8 @@
       "group": "widget:weather",
       "kind": "digit",
       "source": 53,
-      "x": 150,
-      "y": 404,
+      "x": 151,
+      "y": 380,
       "count": 11
     },
     {
@@ -294,7 +294,7 @@
       "kind": "number",
       "source": 4,
       "x": 168,
-      "y": 384,
+      "y": 398,
       "w": 30,
       "h": 20
     }
@@ -616,7 +616,7 @@
       "name": "Battery number",
       "source": 9,
       "x": 232,
-      "y": 395,
+      "y": 403,
       "w": 36,
       "h": 18,
       "parent": "g3.c2",
@@ -649,10 +649,10 @@
       "kind": "digit",
       "name": "value 53",
       "source": 53,
-      "x": 150,
-      "y": 404,
-      "w": 20,
-      "h": 20,
+      "x": 151,
+      "y": 380,
+      "w": 18,
+      "h": 18,
       "parent": "g3.c3",
       "digits": [
         73,
@@ -675,7 +675,7 @@
       "name": "value 4 number",
       "source": 4,
       "x": 168,
-      "y": 384,
+      "y": 398,
       "w": 30,
       "h": 20,
       "parent": "g3.c3",

@@ -206,7 +206,7 @@ function makeArc(size, radius, lineWidth, stops, glowColor) {
 // 11 weather icons for value code 53 (GT2-family / fara spec 1.0).
 // Verified Kanagawa index semantics: 1-2 sun, 5-6 rain, otherwise cloud.
 function makeWeatherIcon(index) {
-  const S = 20;
+  const S = 18;
   const c = createCanvas(S, S);
   const g = c.getContext('2d');
   g.clearRect(0, 0, S, S);
