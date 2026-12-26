@@ -1,0 +1,781 @@
+{
+  "reportVersion": 1,
+  "generatedAt": "2026-12-26T01:30:16.225Z",
+  "project": "Rem Crystal Reverie — Huawei Watch GT2 46mm watch face",
+  "device": {
+    "screenCode": "HWHD02",
+    "name": "Huawei Watch GT2 46mm",
+    "width": 454,
+    "height": 454,
+    "round": true,
+    "firmwareFaceVersion": "2.5.1",
+    "thumbnail": [
+      250,
+      250
+    ],
+    "cover": [
+      960,
+      960
+    ],
+    "iconSmall": [
+      390,
+      390
+    ],
+    "filename": "Rem_Crystal_Reverie_GT2_46mm.hwt",
+    "preview960Filename": "Rem_Crystal_Reverie_preview.png",
+    "preview454Filename": "Rem_Crystal_Reverie_preview_454.png",
+    "faceTitle": "Rem Crystal Reverie",
+    "faceTitleCn": "雷姆·晶蓝幻梦"
+  },
+  "artifact": {
+    "path": "dist/Rem_Crystal_Reverie_GT2_46mm.hwt",
+    "bytes": 636470,
+    "sha256": "020D2E6A6AF9A407FA8760904D8D7DE54178A098818B831656B20F1D790496EA"
+  },
+  "summary": {
+    "passed": 40,
+    "warnings": 2,
+    "failed": 0,
+    "hardwareValidated": false,
+    "result": "PASS_WITH_WARNINGS_FORMAT_ONLY"
+  },
+  "checks": [
+    {
+      "id": "file.exists",
+      "title": "HWT file exists",
+      "status": "PASS",
+      "details": {
+        "path": "dist\\Rem_Crystal_Reverie_GT2_46mm.hwt",
+        "bytes": 636470,
+        "sha256": "020D2E6A6AF9A407FA8760904D8D7DE54178A098818B831656B20F1D790496EA"
+      }
+    },
+    {
+      "id": "file.not_renamed_image",
+      "title": "HWT is a real archive, not an image renamed to .hwt",
+      "status": "PASS",
+      "details": {
+        "bytes": 636470
+      }
+    },
+    {
+      "id": "zip.valid",
+      "title": "ZIP archive is valid with correct CRCs and compression",
+      "status": "PASS",
+      "details": "6 entries verified"
+    },
+    {
+      "id": "zip.required_entries",
+      "title": "All required HWT entries are present",
+      "status": "PASS",
+      "details": {
+        "present": [
+          "description.xml",
+          "com.huawei.watchface",
+          "preview/",
+          "preview/cover.jpg",
+          "preview/icon_small.jpg",
+          "hashCode"
+        ]
+      }
+    },
+    {
+      "id": "zip.entry_list",
+      "title": "ZIP entry inventory",
+      "status": "PASS",
+      "details": [
+        {
+          "name": "description.xml",
+          "bytes": 375,
+          "compressedBytes": 240,
+          "method": "deflate"
+        },
+        {
+          "name": "com.huawei.watchface",
+          "bytes": 672812,
+          "compressedBytes": 387674,
+          "method": "deflate"
+        },
+        {
+          "name": "preview/",
+          "bytes": 0,
+          "compressedBytes": 0,
+          "method": "stored"
+        },
+        {
+          "name": "preview/cover.jpg",
+          "bytes": 192692,
+          "compressedBytes": 190046,
+          "method": "deflate"
+        },
+        {
+          "name": "preview/icon_small.jpg",
+          "bytes": 58248,
+          "compressedBytes": 57766,
+          "method": "deflate"
+        },
+        {
+          "name": "hashCode",
+          "bytes": 129,
+          "compressedBytes": 86,
+          "method": "deflate"
+        }
+      ]
+    },
+    {
+      "id": "desc.xml_wellformed",
+      "title": "description.xml is well-formed and has the HwTheme root",
+      "status": "PASS",
+      "details": {
+        "tags": 10
+      }
+    },
+    {
+      "id": "desc.metadata",
+      "title": "description.xml metadata",
+      "status": "PASS",
+      "details": {
+        "title": "Rem Crystal Reverie",
+        "titleCn": "雷姆·晶蓝幻梦",
+        "author": "Rem Crystal Reverie Project",
+        "designer": "Rem Crystal Reverie Project",
+        "screen": "HWHD02",
+        "version": "2.5.1",
+        "font": "Default"
+      }
+    },
+    {
+      "id": "desc.screen_hwhd02",
+      "title": "Screen code is HWHD02 (Watch GT2 46mm / 454x454)",
+      "status": "PASS",
+      "details": {
+        "screen": "HWHD02"
+      }
+    },
+    {
+      "id": "desc.version",
+      "title": "Face version matches the GT2 46mm / editor template (2.5.1)",
+      "status": "PASS",
+      "details": {
+        "version": "2.5.1",
+        "expected": "2.5.1"
+      }
+    },
+    {
+      "id": "desc.title",
+      "title": "Title matches the project",
+      "status": "PASS",
+      "details": {
+        "title": "Rem Crystal Reverie"
+      }
+    },
+    {
+      "id": "bin.container",
+      "title": "Huawei binary header, FAT and pictures decode cleanly",
+      "status": "PASS",
+      "details": {
+        "version": 2,
+        "layoutBytes": 1148,
+        "pictures": 94,
+        "tableBytes": 752,
+        "dataBytes": 670896,
+        "largestPictureBytes": 426532,
+        "preamble": "5555555501000001",
+        "preambleVariant": "editor-55-family"
+      }
+    },
+    {
+      "id": "bin.header_reserved",
+      "title": "Reserved header word is zero",
+      "status": "PASS",
+      "details": {
+        "value": 0
+      }
+    },
+    {
+      "id": "bin.background_454",
+      "title": "Full-screen background picture is exactly 454 x 454",
+      "status": "PASS",
+      "details": {
+        "picture": "002",
+        "width": 454,
+        "height": 454,
+        "format": "ARGB8888",
+        "opaqueFraction": 1
+      }
+    },
+    {
+      "id": "bin.thumbnail_250",
+      "title": "Watch-list thumbnail picture is a non-blank 250 x 250 image",
+      "status": "PASS",
+      "details": {
+        "picture": "001",
+        "width": 250,
+        "height": 250,
+        "format": "ARGB8888",
+        "meanLuminance": 107.17,
+        "luminanceStdDev": 72.28,
+        "opaqueFraction": 1
+      }
+    },
+    {
+      "id": "bin.background_argb_opaque",
+      "title": "Background is opaque ARGB8888 (BGRA), as expected for this editor-built GT2 face",
+      "status": "PASS",
+      "details": {
+        "format": "ARGB8888",
+        "opaqueFraction": 1
+      }
+    },
+    {
+      "id": "bin.all_argb8888",
+      "title": "All pictures are stored as ARGB8888 (0x8888), the round-screen format",
+      "status": "PASS",
+      "details": {
+        "count": 94
+      }
+    },
+    {
+      "id": "layout.readable",
+      "title": "Layout parses with the upstream Huawei layout reader",
+      "status": "PASS",
+      "details": {
+        "elements": 20
+      }
+    },
+    {
+      "id": "layout.all_known",
+      "title": "Every layer is a known Huawei draw type",
+      "status": "PASS",
+      "details": {
+        "kinds": [
+          "image",
+          "digit",
+          "widget",
+          "arc",
+          "number"
+        ]
+      }
+    },
+    {
+      "id": "layout.no_text_dependency",
+      "title": "No built-in-font text layer is required (all values use picture resources)",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "id": "layout.background_reference",
+      "title": "The single background layer references the 454x454 picture at (0,0)",
+      "status": "PASS",
+      "details": {
+        "image": 2,
+        "x": 0,
+        "y": 0,
+        "w": 454,
+        "h": 454,
+        "imageLayerCount": 1
+      }
+    },
+    {
+      "id": "layout.layer_limit",
+      "title": "Layer count is within Huawei's ~25 layer guidance",
+      "status": "PASS",
+      "details": {
+        "nonWidgetLayers": 16,
+        "widgets": 4
+      }
+    },
+    {
+      "id": "layout.value_codes",
+      "title": "All 15 dynamic value codes are present exactly once; no text/bar/hand or static pseudo-data layer exists",
+      "status": "PASS",
+      "details": {
+        "expectedSources": [
+          0,
+          2,
+          4,
+          9,
+          51,
+          52,
+          53,
+          59,
+          60,
+          61,
+          62,
+          70,
+          71,
+          157,
+          161
+        ],
+        "actualSources": [
+          0,
+          2,
+          4,
+          9,
+          51,
+          52,
+          53,
+          59,
+          60,
+          61,
+          62,
+          70,
+          71,
+          157,
+          161
+        ],
+        "duplicateSources": [],
+        "unexpectedLayer": null
+      }
+    },
+    {
+      "id": "layout.time_digits",
+      "title": "HH:MM uses four live digit layers (59/60/61/62) sharing the correct 0-9 picture set",
+      "status": "PASS",
+      "details": {
+        "layers": [
+          {
+            "source": 59,
+            "count": 3,
+            "x": 142,
+            "y": 45,
+            "w": 40,
+            "h": 56,
+            "ok": true
+          },
+          {
+            "source": 60,
+            "count": 10,
+            "x": 182,
+            "y": 45,
+            "w": 40,
+            "h": 56,
+            "ok": true
+          },
+          {
+            "source": 61,
+            "count": 6,
+            "x": 232,
+            "y": 45,
+            "w": 40,
+            "h": 56,
+            "ok": true
+          },
+          {
+            "source": 62,
+            "count": 10,
+            "x": 272,
+            "y": 45,
+            "w": 40,
+            "h": 56,
+            "ok": true
+          }
+        ],
+        "sharedDigitSet": true
+      }
+    },
+    {
+      "id": "layout.date_weekday",
+      "title": "Date (month 51 with 13 images, day 70/71) and weekday (52 with 8 images) use live picture layers",
+      "status": "PASS",
+      "details": {
+        "layers": [
+          {
+            "source": 51,
+            "count": 13,
+            "x": 172,
+            "y": 21,
+            "w": 27,
+            "h": 20,
+            "ok": true
+          },
+          {
+            "source": 70,
+            "count": 4,
+            "x": 212,
+            "y": 21,
+            "w": 12,
+            "h": 20,
+            "ok": true
+          },
+          {
+            "source": 71,
+            "count": 10,
+            "x": 224,
+            "y": 21,
+            "w": 12,
+            "h": 20,
+            "ok": true
+          },
+          {
+            "source": 52,
+            "count": 8,
+            "x": 243,
+            "y": 21,
+            "w": 40,
+            "h": 20,
+            "ok": true
+          }
+        ],
+        "sharedDayDigitSet": true,
+        "indexNote": "Month 51: index 1..12 = Jan..Dec (slot 0 unused). Weekday 52: index 1..7 = Mon..Sun (slot 0 unused). Matches real GT2-family faces."
+      }
+    },
+    {
+      "id": "layout.data_numbers",
+      "title": "Steps (0), heart rate (2), battery (9) and temperature (4) are live picture-numbers with complete 0-9 sets, transparent defaults and expected alignment (temperature has a minus picture)",
+      "status": "PASS",
+      "details": [
+        {
+          "name": "steps",
+          "source": 0,
+          "x": 36,
+          "y": 196,
+          "w": 65,
+          "h": 22,
+          "places": 5,
+          "digitWidth": 13,
+          "align": 1,
+          "parent": "g3.c0",
+          "allDigitsOk": true,
+          "defaultsTransparent": true,
+          "centerOk": true,
+          "signOk": true,
+          "ok": true
+        },
+        {
+          "name": "heart",
+          "source": 2,
+          "x": 366,
+          "y": 197,
+          "w": 45,
+          "h": 20,
+          "places": 3,
+          "digitWidth": 15,
+          "align": 1,
+          "parent": "g3.c1",
+          "allDigitsOk": true,
+          "defaultsTransparent": true,
+          "centerOk": true,
+          "signOk": true,
+          "ok": true
+        },
+        {
+          "name": "battery",
+          "source": 9,
+          "x": 229,
+          "y": 407,
+          "w": 36,
+          "h": 18,
+          "places": 3,
+          "digitWidth": 12,
+          "align": 1,
+          "parent": "g3.c2",
+          "allDigitsOk": true,
+          "defaultsTransparent": true,
+          "centerOk": true,
+          "signOk": true,
+          "ok": true
+        },
+        {
+          "name": "temperature",
+          "source": 4,
+          "x": 134,
+          "y": 394,
+          "w": 30,
+          "h": 20,
+          "places": 2,
+          "digitWidth": 15,
+          "align": 2,
+          "parent": "g3.c3",
+          "allDigitsOk": true,
+          "defaultsTransparent": true,
+          "centerOk": true,
+          "signOk": true,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "layout.progress_arcs",
+      "title": "Steps (161) and heart-rate (157) arcs use image-local center_point ((w/2,h/2)), matching real Huawei Arc_Res encoding",
+      "status": "PASS",
+      "details": [
+        {
+          "name": "steps",
+          "source": 161,
+          "x": 14,
+          "y": 151,
+          "radius": 43,
+          "lineWidth": 6,
+          "from": 0,
+          "to": 360,
+          "centre": {
+            "x": 54,
+            "y": 54
+          },
+          "parent": "g3.c0",
+          "ok": true
+        },
+        {
+          "name": "heart",
+          "source": 157,
+          "x": 334,
+          "y": 151,
+          "radius": 43,
+          "lineWidth": 6,
+          "from": 0,
+          "to": 360,
+          "centre": {
+            "x": 54,
+            "y": 54
+          },
+          "parent": "g3.c1",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "id": "layout.widget_taps",
+      "title": "Four data widgets carry the matching Huawei data types (10 steps, 11 heart, 17 battery, 21 weather) and transparent preview pictures",
+      "status": "PASS",
+      "details": [
+        {
+          "parentId": "g3.c0",
+          "index": 0,
+          "tapApp": 10,
+          "preview": 90,
+          "childLayers": 2,
+          "rect": {
+            "x": 14,
+            "y": 151,
+            "w": 108,
+            "h": 108
+          },
+          "childSources": [
+            161,
+            0
+          ]
+        },
+        {
+          "parentId": "g3.c1",
+          "index": 1,
+          "tapApp": 11,
+          "preview": 91,
+          "childLayers": 2,
+          "rect": {
+            "x": 334,
+            "y": 151,
+            "w": 108,
+            "h": 108
+          },
+          "childSources": [
+            157,
+            2
+          ]
+        },
+        {
+          "parentId": "g3.c2",
+          "index": 2,
+          "tapApp": 17,
+          "preview": 92,
+          "childLayers": 1,
+          "rect": {
+            "x": 225,
+            "y": 403,
+            "w": 56,
+            "h": 26
+          },
+          "childSources": [
+            9
+          ]
+        },
+        {
+          "parentId": "g3.c3",
+          "index": 3,
+          "tapApp": 21,
+          "preview": 93,
+          "childLayers": 2,
+          "rect": {
+            "x": 132,
+            "y": 390,
+            "w": 72,
+            "h": 48
+          },
+          "childSources": [
+            53,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "layout.widget_parents",
+      "title": "Every data layer belongs to a widget container",
+      "status": "PASS",
+      "details": {
+        "widgets": 4
+      }
+    },
+    {
+      "id": "layout.image_refs_valid",
+      "title": "Every structurally referenced picture exists in the table and matches the layout name scan",
+      "status": "PASS",
+      "details": {
+        "referencedPictures": 93,
+        "missing": [],
+        "matchesNameScan": true
+      }
+    },
+    {
+      "id": "layout.all_assets_used",
+      "title": "All non-thumbnail pictures are referenced; thumbnail 001 is reserved for the watch list",
+      "status": "PASS",
+      "details": {
+        "totalPictures": 94,
+        "referenced": 93,
+        "unreferenced": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "size.body_budget",
+      "title": "Encoded picture data is below the conservative GT2 690 KiB body budget",
+      "status": "PASS",
+      "details": {
+        "bodyBytes": 670896,
+        "limitBytes": 706560,
+        "marginBytes": 35664
+      }
+    },
+    {
+      "id": "size.largest_image",
+      "title": "Largest single picture is below the ~686 KiB single-image safety limit",
+      "status": "PASS",
+      "details": {
+        "largestPicture": "002",
+        "bytes": 426532,
+        "limitBytes": 702464
+      }
+    },
+    {
+      "id": "size.file_budget",
+      "title": "HWT file is below 800 KiB",
+      "status": "PASS",
+      "details": {
+        "bytes": 636470
+      }
+    },
+    {
+      "id": "hash.entry",
+      "title": "hashCode matches uppercase SHA-256 of description.xml and com.huawei.watchface",
+      "status": "PASS",
+      "details": {
+        "hashCode": "2458C60D98A5701ACB1A03E234C662120C30CF6B7B768F28E132994924DF366B,9D3CAE4BCCECE995E3457F9D11BC34BB45854412BC89C1E4A56888891DC12436"
+      }
+    },
+    {
+      "id": "preview.cover",
+      "title": "preview/cover.jpg is a valid 960x960 JPEG",
+      "status": "PASS",
+      "details": {
+        "height": 960,
+        "width": 960
+      }
+    },
+    {
+      "id": "preview.icon",
+      "title": "preview/icon_small.jpg is a valid 390x390 JPEG",
+      "status": "PASS",
+      "details": {
+        "height": 390,
+        "width": 390
+      }
+    },
+    {
+      "id": "preview.cover_content",
+      "title": "Embedded cover is a real rendered face, not blank",
+      "status": "PASS",
+      "details": {
+        "width": 960,
+        "height": 960,
+        "meanLuminance": 104.89,
+        "luminanceStdDev": 77.52,
+        "brightFraction": 0.321,
+        "sampledColors": 4883,
+        "label": "cover"
+      }
+    },
+    {
+      "id": "preview.icon_content",
+      "title": "Embedded icon is a real rendered face, not blank",
+      "status": "PASS",
+      "details": {
+        "width": 390,
+        "height": 390,
+        "meanLuminance": 104.91,
+        "luminanceStdDev": 77.21,
+        "brightFraction": 0.321,
+        "sampledColors": 3871,
+        "label": "icon"
+      }
+    },
+    {
+      "id": "preview_960",
+      "title": "Rem_Crystal_Reverie_preview.png is a valid 960x960 rendered PNG",
+      "status": "PASS",
+      "details": {
+        "width": 960,
+        "height": 960,
+        "meanLuminance": 109.1,
+        "luminanceStdDev": 73.17,
+        "brightFraction": 0.328,
+        "sampledColors": 4445,
+        "label": "Rem_Crystal_Reverie_preview.png"
+      }
+    },
+    {
+      "id": "preview_454",
+      "title": "Rem_Crystal_Reverie_preview_454.png is a valid 454x454 rendered PNG",
+      "status": "PASS",
+      "details": {
+        "width": 454,
+        "height": 454,
+        "meanLuminance": 109.1,
+        "luminanceStdDev": 73.8,
+        "brightFraction": 0.329,
+        "sampledColors": 3696,
+        "label": "Rem_Crystal_Reverie_preview_454.png"
+      }
+    },
+    {
+      "id": "hardware.not_tested",
+      "title": "Physical Huawei Watch GT2 46mm installation/display/data test NOT performed",
+      "status": "WARN",
+      "details": {
+        "reason": "No Android phone, Huawei Health/Gadgetbridge and physical GT2 46mm were available in this build environment.",
+        "evidenceAvailable": "ZIP/binary/RLE/layout/picture/preview checks only; true firmware acceptance and live sensor updates must be confirmed on hardware."
+      }
+    },
+    {
+      "id": "feature.weather",
+      "title": "Weather layers use live value codes 4/53, but data depends on phone weather sync and is not device-verified",
+      "status": "WARN",
+      "details": {
+        "reason": "Temperature (value 4) and weather icon (value 53, 11 images) are now live HWT layers in a data_type 21 container. They depend on the phone/Huawei Health syncing weather data to the watch; no weather condition text code is known, so only the icon is shown.",
+        "affectedRegion": "bottom-left live temperature + static ℃ + live weather icon (value 4/53); background is clean user artwork with no old weather text."
+      }
+    }
+  ],
+  "limitsAndCaveats": [
+    "No physical GT2 46mm or Android phone test was possible; format-level checks passed but real-device acceptance is unverified.",
+    "GT2 42mm (HWHD01, 390x390) is a different device and must not use this file.",
+    "GT2e/GT2 Pro compatibility is likely by screen code but not separately tested here.",
+    "Temperature (value 4) and weather icon (value 53, 11 pictures) are live HWT layers in a data_type 21 container, but their values depend on the phone/Huawei Health syncing weather data to the watch and are not verified on a physical GT2 46mm. No condition-text value code is known, so the live weather indicator is the icon.",
+    "Reference editor README states 454x454 faces match Theme Studio output but were never tried on a device; this project inherits that limitation.",
+    "Month (51) and weekday (52) now use the real GT2-family indexing verified in external samples: 13 month images (index 1..12) and 8 weekday images (index 1..7 = Mon..Sun). The actual device rendering still needs confirmation on hardware.",
+    "Steps/heart/battery numbers use align=1 with transparent default pictures and 5/3/3 places; temperature uses align=2 with a minus picture. Centering/leading-place behavior should be confirmed on hardware.",
+    "The face-safe-zone overlay check is recorded in docs/build-metadata.json (zero overlay before compression); the verifier decodes the stored background but does not re-run the artwork composition or compression itself."
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "project": "Rem Crystal Reverie - Huawei Watch GT2 46mm watch face",
+  "version": "1.0.0",
+  "device": {
+    "name": "Huawei Watch GT2 46mm",
+    "code": "HWHD02",
+    "width": 454,
+    "height": 454,
+    "round": true,
+    "firmware_face_version": "2.5.1",
+    "face_title": "Rem Crystal Reverie",
+    "face_title_cn": "雷姆·晶蓝幻梦"
+  },
+  "screen": {
+    "code": "HWHD02",
+    "width": 454,
+    "height": 454,
+    "round": true
+  },
+  "artifact": {
+    "name": "Rem_Crystal_Reverie_GT2_46mm.hwt",
+    "size": 636470,
+    "sha256": "020D2E6A6AF9A407FA8760904D8D7DE54178A098818B831656B20F1D790496EA"
+  },
+  "preview": {
+    "name": "Rem_Crystal_Reverie_preview.png",
+    "size": 1026883,
+    "sha256": "57D2C70BAB8941205CBC33227F34929D8A44E33CA34087EEFA22C59B3B53D208",
+    "width": 960,
+    "height": 960
+  },
+  "files": [
+    {
+      "name": "Rem_Crystal_Reverie_GT2_46mm.hwt",
+      "size": 636470,
+      "sha256": "020D2E6A6AF9A407FA8760904D8D7DE54178A098818B831656B20F1D790496EA",
+      "download_url": null
+    },
+    {
+      "name": "Rem_Crystal_Reverie_preview.png",
+      "size": 1026883,
+      "sha256": "57D2C70BAB8941205CBC33227F34929D8A44E33CA34087EEFA22C59B3B53D208",
+      "download_url": null
+    },
+    {
+      "name": "Rem_Crystal_Reverie_preview_454.png",
+      "size": 276698,
+      "sha256": "9878441FD8CAED1D51375C273E55693C7C98973CD5A2F61C6F8472B71D5EB6FD",
+      "download_url": null
+    },
+    {
+      "name": "README.md",
+      "size": 9563,
+      "sha256": "67D80F2D627EE72E9B4E1DCF000854403CD99FB465A901BB3C310C3B91CA9306",
+      "download_url": null
+    }
+  ],
+  "download_url": null,
+  "release_url": null,
+  "published": false,
+  "publish_status": "local_only_not_uploaded",
+  "sha256sums_file": "SHA256SUMS.txt",
+  "hardware_validated": false,
+  "weather_supported": true,
+  "aod_included": false,
+  "built_at": "2026-12-26T01:30:16.010Z",
+  "verification": {
+    "result": "PASS_WITH_WARNINGS_FORMAT_ONLY",
+    "passed": 40,
+    "warnings": 2,
+    "failed": 0,
+    "report": "docs/COMPATIBILITY_REPORT.md"
+  },
+  "upload": {
+    "script": "scripts/publish.js",
+    "required_env": [
+      "GITHUB_TOKEN"
+    ],
+    "note": "未上传，无云端凭据；运行脚本后才会产生稳定 HTTPS 地址"
+  }
+}

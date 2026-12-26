@@ -1,0 +1,31 @@
+{
+  "name": "rem-crystal-reverie-gt2-46mm",
+  "version": "1.0.0",
+  "description": "Rem (Re:Zero) blue-crystal themed sample-replica HWT watch face for Huawei Watch GT2 46mm (454x454, HWHD02)",
+  "main": "scripts/build.js",
+  "scripts": {
+    "build": "node scripts/build.js && node scripts/verify.js && node scripts/make-release.js",
+    "build:face": "node scripts/build.js",
+    "verify": "node scripts/verify.js",
+    "release": "node scripts/make-release.js",
+    "publish:dry": "node scripts/publish.js --dry-run",
+    "publish": "node scripts/publish.js --execute"
+  },
+  "keywords": [
+    "huawei",
+    "watchface",
+    "hwt",
+    "gt2",
+    "gt2-46mm",
+    "HWHD02",
+    "rezero",
+    "rem"
+  ],
+  "author": "Rem Crystal Reverie Project",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "pngjs": "^7.0.0"
+  }
+}

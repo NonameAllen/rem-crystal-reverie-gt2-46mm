@@ -1,0 +1,827 @@
+{
+  "project": "Rem Crystal Reverie - Huawei Watch GT2 46mm watch face",
+  "builtAt": "2026-12-26T01:30:16.010Z",
+  "buildHost": {
+    "node": "v24.14.1",
+    "platform": "win32",
+    "arch": "x64"
+  },
+  "device": {
+    "screenCode": "HWHD02",
+    "name": "Huawei Watch GT2 46mm",
+    "width": 454,
+    "height": 454,
+    "round": true,
+    "firmwareFaceVersion": "2.5.1",
+    "thumbnail": [
+      250,
+      250
+    ],
+    "cover": [
+      960,
+      960
+    ],
+    "iconSmall": [
+      390,
+      390
+    ],
+    "filename": "Rem_Crystal_Reverie_GT2_46mm.hwt",
+    "preview960Filename": "Rem_Crystal_Reverie_preview.png",
+    "preview454Filename": "Rem_Crystal_Reverie_preview_454.png",
+    "faceTitle": "Rem Crystal Reverie",
+    "faceTitleCn": "雷姆·晶蓝幻梦"
+  },
+  "output": {
+    "hwt": "Rem_Crystal_Reverie_GT2_46mm.hwt",
+    "hwtBytes": 636470,
+    "hwtSha256": "020D2E6A6AF9A407FA8760904D8D7DE54178A098818B831656B20F1D790496EA"
+  },
+  "inputs": {
+    "background": "input/background_clean_1254.png",
+    "backgroundBytes": 2278228,
+    "backgroundSha256": "DAF0E2660C3120C9CA5AFC416C61675C21657987AAD751F0967EE176707F834A",
+    "backgroundSize": [
+      1254,
+      1254
+    ],
+    "note": "Clean 1254x1254 Rem artwork supplied by the user (Downloads/abf7ce8b-15ef-41bd-b428-e1c8c71daac9.png); scaled to 454x454 with no baked UI."
+  },
+  "compression": {
+    "backgroundFlattenTolerance": 16,
+    "thumbnailFlattenTolerance": 48,
+    "backgroundPackedBytes": 426540,
+    "totalPictureBytesIncludingTable": 671640,
+    "bodyBytes": 671648,
+    "largestPictures": [
+      {
+        "index": 2,
+        "name": "002",
+        "w": 454,
+        "h": 454,
+        "format": "ARGB8888",
+        "packedBytes": 426540
+      },
+      {
+        "index": 1,
+        "name": "001",
+        "w": 250,
+        "h": 250,
+        "format": "ARGB8888",
+        "packedBytes": 76144
+      },
+      {
+        "index": 89,
+        "name": "089",
+        "w": 108,
+        "h": 108,
+        "format": "ARGB8888",
+        "packedBytes": 18500
+      },
+      {
+        "index": 90,
+        "name": "090",
+        "w": 108,
+        "h": 108,
+        "format": "ARGB8888",
+        "packedBytes": 18380
+      },
+      {
+        "index": 3,
+        "name": "003",
+        "w": 40,
+        "h": 56,
+        "format": "ARGB8888",
+        "packedBytes": 6556
+      },
+      {
+        "index": 11,
+        "name": "011",
+        "w": 40,
+        "h": 56,
+        "format": "ARGB8888",
+        "packedBytes": 6544
+      },
+      {
+        "index": 12,
+        "name": "012",
+        "w": 40,
+        "h": 56,
+        "format": "ARGB8888",
+        "packedBytes": 6380
+      },
+      {
+        "index": 9,
+        "name": "009",
+        "w": 40,
+        "h": 56,
+        "format": "ARGB8888",
+        "packedBytes": 6376
+      }
+    ],
+    "note": "HW.flatten keeps edges and merges only nearly-equal horizontal runs; 8888 pictures are RLE-packed by the editor core."
+  },
+  "faceZoneCheck": {
+    "rect": {
+      "x": 150,
+      "y": 130,
+      "w": 154,
+      "h": 180
+    },
+    "purpose": "No panel, ring, text, particle or ornament is drawn over the central Rem art; only the lossless pre-compression overlay check and the background RLE flattening touch this area.",
+    "beforeCompression": {
+      "pixels": 27720,
+      "changed": 0,
+      "meanMaxChannelDiff": 0,
+      "maxChannelDiff": 0
+    },
+    "afterCompression": {
+      "pixels": 27720,
+      "changed": 18897,
+      "meanMaxChannelDiff": 3.5209,
+      "maxChannelDiff": 12
+    }
+  },
+  "previewImages": {
+    "coverJpeg": {
+      "height": 960,
+      "width": 960
+    },
+    "iconSmallJpeg": {
+      "height": 390,
+      "width": 390
+    },
+    "previewPng": [
+      960,
+      960
+    ],
+    "preview454Png": [
+      454,
+      454
+    ]
+  },
+  "sampleValuesForPreviewOnly": {
+    "hour": "15",
+    "minute": "51",
+    "month": 12,
+    "day": 22,
+    "weekday": 1,
+    "steps": 8264,
+    "heart": 72,
+    "battery": 78,
+    "temperature": 18,
+    "weather": 1
+  },
+  "layers": [
+    {
+      "group": "time",
+      "kind": "digit",
+      "source": 59,
+      "x": 142,
+      "y": 45,
+      "count": 3
+    },
+    {
+      "group": "time",
+      "kind": "digit",
+      "source": 60,
+      "x": 182,
+      "y": 45,
+      "count": 10
+    },
+    {
+      "group": "time",
+      "kind": "digit",
+      "source": 61,
+      "x": 232,
+      "y": 45,
+      "count": 6
+    },
+    {
+      "group": "time",
+      "kind": "digit",
+      "source": 62,
+      "x": 272,
+      "y": 45,
+      "count": 10
+    },
+    {
+      "group": "date",
+      "kind": "digit",
+      "source": 51,
+      "x": 172,
+      "y": 21,
+      "count": 13
+    },
+    {
+      "group": "date",
+      "kind": "digit",
+      "source": 70,
+      "x": 212,
+      "y": 21,
+      "count": 4
+    },
+    {
+      "group": "date",
+      "kind": "digit",
+      "source": 71,
+      "x": 224,
+      "y": 21,
+      "count": 10
+    },
+    {
+      "group": "date",
+      "kind": "digit",
+      "source": 52,
+      "x": 243,
+      "y": 21,
+      "count": 8
+    },
+    {
+      "group": "widget:steps",
+      "kind": "arc",
+      "source": 161,
+      "x": 14,
+      "y": 151,
+      "w": 108,
+      "h": 108
+    },
+    {
+      "group": "widget:steps",
+      "kind": "number",
+      "source": 0,
+      "x": 36,
+      "y": 196,
+      "w": 65,
+      "h": 22
+    },
+    {
+      "group": "widget:heart",
+      "kind": "arc",
+      "source": 157,
+      "x": 334,
+      "y": 151,
+      "w": 108,
+      "h": 108
+    },
+    {
+      "group": "widget:heart",
+      "kind": "number",
+      "source": 2,
+      "x": 366,
+      "y": 197,
+      "w": 45,
+      "h": 20
+    },
+    {
+      "group": "widget:battery",
+      "kind": "number",
+      "source": 9,
+      "x": 229,
+      "y": 407,
+      "w": 36,
+      "h": 18
+    },
+    {
+      "group": "widget:weather",
+      "kind": "digit",
+      "source": 53,
+      "x": 146,
+      "y": 414,
+      "count": 11
+    },
+    {
+      "group": "widget:weather",
+      "kind": "number",
+      "source": 4,
+      "x": 134,
+      "y": 394,
+      "w": 30,
+      "h": 20
+    }
+  ],
+  "valueCodes": {
+    "steps": 0,
+    "heartRate": 2,
+    "temperature": 4,
+    "battery": 9,
+    "month": 51,
+    "weekday": 52,
+    "weather": 53,
+    "hourTens": 59,
+    "hourOnes": 60,
+    "minuteTens": 61,
+    "minuteOnes": 62,
+    "dayTens": 70,
+    "dayOnes": 71,
+    "heartRateProgress": 157,
+    "stepsProgress": 161
+  },
+  "tapApp": {
+    "steps": 10,
+    "heart": 11,
+    "battery": 17,
+    "weather": 21
+  },
+  "elements": [
+    {
+      "id": "g0.l0",
+      "kind": "image",
+      "name": "Picture 002",
+      "x": 0,
+      "y": 0,
+      "w": 454,
+      "h": 454,
+      "image": 1
+    },
+    {
+      "id": "g1.l0",
+      "kind": "digit",
+      "name": "Hour tens",
+      "source": 59,
+      "x": 142,
+      "y": 45,
+      "w": 40,
+      "h": 56,
+      "digits": [
+        2,
+        3,
+        4
+      ],
+      "image": 2
+    },
+    {
+      "id": "g1.l1",
+      "kind": "digit",
+      "name": "Hour ones",
+      "source": 60,
+      "x": 182,
+      "y": 45,
+      "w": 40,
+      "h": 56,
+      "digits": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "image": 2
+    },
+    {
+      "id": "g1.l2",
+      "kind": "digit",
+      "name": "Minute tens",
+      "source": 61,
+      "x": 232,
+      "y": 45,
+      "w": 40,
+      "h": 56,
+      "digits": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "image": 2
+    },
+    {
+      "id": "g1.l3",
+      "kind": "digit",
+      "name": "Minute ones",
+      "source": 62,
+      "x": 272,
+      "y": 45,
+      "w": 40,
+      "h": 56,
+      "digits": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "image": 2
+    },
+    {
+      "id": "g2.l0",
+      "kind": "digit",
+      "name": "Month",
+      "source": 51,
+      "x": 172,
+      "y": 21,
+      "w": 27,
+      "h": 20,
+      "digits": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "image": 22
+    },
+    {
+      "id": "g2.l1",
+      "kind": "digit",
+      "name": "Date tens",
+      "source": 70,
+      "x": 212,
+      "y": 21,
+      "w": 12,
+      "h": 20,
+      "digits": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "image": 12
+    },
+    {
+      "id": "g2.l2",
+      "kind": "digit",
+      "name": "Date ones",
+      "source": 71,
+      "x": 224,
+      "y": 21,
+      "w": 12,
+      "h": 20,
+      "digits": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "image": 12
+    },
+    {
+      "id": "g2.l3",
+      "kind": "digit",
+      "name": "Weekday",
+      "source": 52,
+      "x": 243,
+      "y": 21,
+      "w": 40,
+      "h": 20,
+      "digits": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "image": 35
+    },
+    {
+      "id": "g3.c0",
+      "kind": "widget",
+      "name": "Steps widget",
+      "x": 14,
+      "y": 151,
+      "w": 108,
+      "h": 108
+    },
+    {
+      "id": "g3.c0.l0",
+      "kind": "arc",
+      "name": "Steps arc",
+      "source": 161,
+      "x": 14,
+      "y": 151,
+      "w": 108,
+      "h": 108,
+      "parent": "g3.c0",
+      "image": 88,
+      "radius": 43,
+      "lineWidth": 6,
+      "from": 0,
+      "to": 360
+    },
+    {
+      "id": "g3.c0.l1",
+      "kind": "number",
+      "name": "Steps number",
+      "source": 0,
+      "x": 36,
+      "y": 196,
+      "w": 65,
+      "h": 22,
+      "parent": "g3.c0",
+      "align": 1,
+      "digits": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "image": 53
+    },
+    {
+      "id": "g3.c1",
+      "kind": "widget",
+      "name": "Heart rate widget",
+      "x": 334,
+      "y": 151,
+      "w": 108,
+      "h": 108
+    },
+    {
+      "id": "g3.c1.l0",
+      "kind": "arc",
+      "name": "Heart rate arc",
+      "source": 157,
+      "x": 334,
+      "y": 151,
+      "w": 108,
+      "h": 108,
+      "parent": "g3.c1",
+      "image": 89,
+      "radius": 43,
+      "lineWidth": 6,
+      "from": 0,
+      "to": 360
+    },
+    {
+      "id": "g3.c1.l1",
+      "kind": "number",
+      "name": "Heart rate number",
+      "source": 2,
+      "x": 366,
+      "y": 197,
+      "w": 45,
+      "h": 20,
+      "parent": "g3.c1",
+      "align": 1,
+      "digits": [
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "image": 63
+    },
+    {
+      "id": "g3.c2",
+      "kind": "widget",
+      "name": "Battery widget",
+      "x": 225,
+      "y": 403,
+      "w": 56,
+      "h": 26
+    },
+    {
+      "id": "g3.c2.l0",
+      "kind": "number",
+      "name": "Battery number",
+      "source": 9,
+      "x": 229,
+      "y": 407,
+      "w": 36,
+      "h": 18,
+      "parent": "g3.c2",
+      "align": 1,
+      "digits": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "image": 43
+    },
+    {
+      "id": "g3.c3",
+      "kind": "widget",
+      "name": "Widget 4",
+      "x": 132,
+      "y": 390,
+      "w": 72,
+      "h": 48
+    },
+    {
+      "id": "g3.c3.l0",
+      "kind": "digit",
+      "name": "value 53",
+      "source": 53,
+      "x": 146,
+      "y": 414,
+      "w": 24,
+      "h": 24,
+      "parent": "g3.c3",
+      "digits": [
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "image": 73
+    },
+    {
+      "id": "g3.c3.l1",
+      "kind": "number",
+      "name": "value 4 number",
+      "source": 4,
+      "x": 134,
+      "y": 394,
+      "w": 30,
+      "h": 20,
+      "parent": "g3.c3",
+      "align": 2,
+      "digits": [
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "image": 63
+    }
+  ],
+  "fonts": [
+    "C:/Windows/Fonts/segoeuib.ttf",
+    "C:/Windows/Fonts/segoeuisl.ttf",
+    "C:/Windows/Fonts/msyhbd.ttc",
+    "C:/Windows/Fonts/msyh.ttc",
+    "C:/Windows/Fonts/bahnschrift.ttf"
+  ],
+  "weather": {
+    "implemented": true,
+    "live": true,
+    "temperatureValueCode": 4,
+    "weatherIconValueCode": 53,
+    "iconCount": 11,
+    "note": "Temperature (value 4) and weather icon (value 53) are live HWT layers in a data_type 21 container. They depend on the phone/Huawei Health syncing weather data to the watch; the old static 18°C/多云 text was removed. The ℃ mark is static."
+  },
+  "pictureIndexMap": {
+    "thumbnail": 1,
+    "background": 2,
+    "timeDigits": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "dateDigits": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "monthPairs": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "weekdays": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+    ],
+    "stepDigits": [
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "stepsDigits": [
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "mediumDigits": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73
+    ],
+    "minusSign": 85,
+    "weatherIcons": [
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84
+    ],
+    "blankStep": 86,
+    "blankSteps": 87,
+    "blankMedium": 88,
+    "stepsArc": 89,
+    "heartArc": 90,
+    "previews": [
+      91,
+      92,
+      93,
+      94
+    ]
+  }
+}

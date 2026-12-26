@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate">
+<title>下载 Rem Crystal Reverie — 华为 Watch GT2 46mm 表盘</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif; background:radial-gradient(circle at 50% 0%,#1c4b8c 0%,#0a1c3d 45%,#030712 100%); color:#eaf6ff; min-height:100vh; }
+  main { max-width:560px; margin:0 auto; padding:24px 18px 48px; }
+  h1 { font-size:22px; line-height:1.35; margin:8px 0 4px; text-align:center; letter-spacing:.5px; }
+  .sub { text-align:center; color:#a9d8ff; font-size:13px; margin-bottom:18px; }
+  .card { background:rgba(8,24,64,.72); border:1px solid rgba(160,225,255,.4); border-radius:18px; padding:18px 16px; margin:14px 0; box-shadow:0 10px 30px rgba(0,10,35,.35); }
+  .warn { border-color:rgba(255,196,120,.55); background:rgba(60,38,12,.45); color:#ffe2b8; font-size:13px; line-height:1.6; }
+  .meta { font-size:13px; line-height:1.7; color:#c7e7ff; word-break:break-all; }
+  .meta code { color:#fff; background:rgba(0,0,0,.28); padding:1px 4px; border-radius:4px; }
+  button.big { display:block; width:100%; border:0; border-radius:14px; padding:15px 16px; font-size:17px; font-weight:700; color:#062045; background:linear-gradient(180deg,#e9fbff,#8ad8ff); box-shadow:0 8px 22px rgba(70,190,255,.35); cursor:pointer; margin:12px 0 6px; }
+  button.big:disabled { opacity:.6; cursor:wait; }
+  button.ghost { display:inline-block; border:1px solid rgba(165,225,255,.5); background:rgba(9,28,74,.6); color:#dff4ff; border-radius:10px; padding:9px 12px; font-size:13px; cursor:pointer; margin:4px 6px 4px 0; }
+  #status { min-height:22px; font-size:13px; color:#bfeaff; margin-top:8px; }
+  .progress { height:8px; background:rgba(255,255,255,.12); border-radius:99px; overflow:hidden; margin-top:8px; }
+  .progress > i { display:block; height:100%; width:0%; background:linear-gradient(90deg,#5fe5ff,#b58cff); transition:width .15s; }
+  .preview-wrap { text-align:center; }
+  #preview { width:100%; max-width:454px; height:auto; border-radius:50%; display:none; box-shadow:0 0 36px rgba(80,180,255,.35); }
+  .hint { font-size:12px; color:#9fc9e8; line-height:1.7; }
+  h2 { font-size:15px; margin:0 0 8px; color:#cfefff; }
+  a { color:#8edcff; }
+  ul { margin:6px 0 0 18px; padding:0; font-size:13px; line-height:1.8; color:#c7e7ff; }
+</style>
+</head>
+<body>
+<main>
+  <h1>雷姆·晶蓝幻梦<br>Rem Crystal Reverie</h1>
+  <div class="sub">Huawei Watch GT2 46mm ｜ HWHD02 ｜ 454×454 圆形屏 ｜ 全新独立表盘</div>
+
+  <div class="card warn">
+    <b>仅限华为 Watch GT2 46mm。</b>严禁安装到 GT2 42mm（HWHD01，390×390）或其他分辨率。
+    本表盘尚未经过 GT2 46mm 真机验证；格式校验 40 项通过、2 项警告（未真机验证、天气依赖手机同步）。
+  </div>
+
+  <div class="card">
+    <button class="big" id="dl">下载 Rem_Crystal_Reverie_GT2_46mm.hwt（621.6 KB）</button>
+    <div class="progress"><i id="bar"></i></div>
+    <div id="status">点击按钮后，本页面会在手机浏览器中自动合并并校验文件，然后保存为 .hwt。</div>
+    <div class="meta" style="margin-top:12px">
+      文件名：<code>Rem_Crystal_Reverie_GT2_46mm.hwt</code><br>
+      大小：<code>636470</code> 字节<br>
+      SHA256：<code>020D2E6A6AF9A407FA8760904D8D7DE54178A098818B831656B20F1D790496EA</code>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>手机上怎么安装</h2>
+    <ul>
+      <li>下载得到 <code>Rem_Crystal_Reverie_GT2_46mm.hwt</code> 后，<b>不要解压、不要改名</b>。</li>
+      <li>推荐：打开 <b>Gadgetbridge → File Installer / 安装器</b>，选择该 .hwt 安装。</li>
+      <li>备选：Huawei Health 本地表盘入口（不同版本/地区入口不同，未在 GT2 46mm 验证）。</li>
+      <li>安装后到手表表盘列表选择 <b>Rem Crystal Reverie / 雷姆·晶蓝幻梦</b>。</li>
+    </ul>
+  </div>
+
+  <div class="card preview-wrap">
+    <h2>表盘预览</h2>
+    <button class="ghost" id="loadPreview">加载预览图</button>
+    <img id="preview" alt="Rem Crystal Reverie 表盘预览">
+    <div class="hint" id="previewStatus"></div>
+  </div>
+
+  <div class="card hint">
+    技术说明：由于当前构建网络对单次上传体积有限制，HWT 被拆成 10 个 64KB 片段存放在本仓库
+    <a href="https://github.com/NonameAllen/rem-crystal-reverie-gt2-46mm/tree/main/release/parts">release/parts</a>。点击上方下载按钮时，浏览器会从本站读取片段、
+    拼接成完整 HWT，并用 SHA-256 校验后再保存；你不需要手动拼接。<br>
+    如果手机浏览器没有自动开始下载，请换用 Chrome / Edge，或把本页链接发到电脑上打开。
+    校验值也可在 <a href="https://raw.githubusercontent.com/NonameAllen/rem-crystal-reverie-gt2-46mm/main/release/SHA256SUMS.txt">SHA256SUMS.txt</a> 查看。
+  </div>
+</main>
+<script>
+const SPECS = {"hwt":{"name":"Rem_Crystal_Reverie_GT2_46mm.hwt","size":636470,"sha256":"020D2E6A6AF9A407FA8760904D8D7DE54178A098818B831656B20F1D790496EA","parts":["part-00.bin","part-01.bin","part-02.bin","part-03.bin","part-04.bin","part-05.bin","part-06.bin","part-07.bin","part-08.bin","part-09.bin"]},"preview":{"name":"Rem_Crystal_Reverie_preview.png","size":1026883,"sha256":"57D2C70BAB8941205CBC33227F34929D8A44E33CA34087EEFA22C59B3B53D208","parts":["preview-part-00.bin","preview-part-01.bin","preview-part-02.bin","preview-part-03.bin","preview-part-04.bin","preview-part-05.bin","preview-part-06.bin","preview-part-07.bin","preview-part-08.bin","preview-part-09.bin","preview-part-10.bin","preview-part-11.bin","preview-part-12.bin","preview-part-13.bin","preview-part-14.bin","preview-part-15.bin"]},"preview454":{"name":"Rem_Crystal_Reverie_preview_454.png","size":276698,"sha256":"9878441FD8CAED1D51375C273E55693C7C98973CD5A2F61C6F8472B71D5EB6FD","parts":["preview454-part-00.bin","preview454-part-01.bin","preview454-part-02.bin","preview454-part-03.bin","preview454-part-04.bin"]}};
+const $ = (id) => document.getElementById(id);
+const hex = (buf) => [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('').toUpperCase();
+const CACHE_KEY = SPECS.hwt.sha256.slice(0, 12);
+async function fetchParts(parts, onProgress) {
+  const chunks = [];
+  let done = 0;
+  for (const name of parts) {
+    const res = await fetch('./release/parts/' + name + '?v=' + CACHE_KEY, { cache: 'no-store' });
+    if (!res.ok) throw new Error('下载片段失败: ' + name + ' (' + res.status + ')');
+    const ab = await res.arrayBuffer();
+    chunks.push(new Uint8Array(ab));
+    done++;
+    if (onProgress) onProgress(done / parts.length);
+  }
+  const total = chunks.reduce((n, c) => n + c.length, 0);
+  const out = new Uint8Array(total);
+  let off = 0;
+  for (const c of chunks) { out.set(c, off); off += c.length; }
+  return out;
+}
+async function buildBlob(spec, onProgress) {
+  const bytes = await fetchParts(spec.parts, onProgress);
+  if (bytes.length !== spec.size) throw new Error('合并后大小不符（可能缓存了旧片段，请刷新页面）: ' + bytes.length + ' != ' + spec.size);
+  if (window.crypto && crypto.subtle) {
+    const digest = await crypto.subtle.digest('SHA-256', bytes);
+    const got = hex(digest);
+    if (got !== spec.sha256) throw new Error('SHA256 校验失败: ' + got);
+  }
+  return new Blob([bytes], { type: 'application/octet-stream' });
+}
+$('dl').addEventListener('click', async () => {
+  const btn = $('dl'), status = $('status'), bar = $('bar');
+  btn.disabled = true; bar.style.width = '0%'; status.textContent = '正在读取片段…';
+  try {
+    const blob = await buildBlob(SPECS.hwt, (p) => { bar.style.width = Math.round(p * 100) + '%'; status.textContent = '正在读取并校验… ' + Math.round(p * 100) + '%'; });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url; a.download = SPECS.hwt.name; a.rel = 'noopener';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
+    status.textContent = '已生成并校验 ' + SPECS.hwt.name + '（' + SPECS.hwt.size + ' 字节）。请在浏览器“下载”中查看。';
+  } catch (e) {
+    status.textContent = '下载失败：' + (e && e.message ? e.message : e) + '。请刷新页面或换用 Chrome/Edge 重试。';
+  } finally { btn.disabled = false; }
+});
+async function loadPreview(spec, imgId, statusId) {
+  const img = $(imgId), st = $(statusId);
+  if (img.dataset.loaded) return;
+  st.textContent = '正在加载预览…';
+  try {
+    const blob = await buildBlob(spec);
+    img.src = URL.createObjectURL(blob); img.style.display = 'block'; img.dataset.loaded = '1';
+    st.textContent = '';
+  } catch (e) { st.textContent = '预览加载失败：' + (e && e.message ? e.message : e); }
+}
+$('loadPreview').addEventListener('click', () => loadPreview(SPECS.preview454, 'preview', 'previewStatus'));
+</script>
+</body>
+</html>
