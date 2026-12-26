@@ -20,39 +20,39 @@
   },
   "artifact": {
     "name": "Rem_Crystal_Reverie_GT2_46mm.hwt",
-    "size": 636470,
-    "sha256": "020D2E6A6AF9A407FA8760904D8D7DE54178A098818B831656B20F1D790496EA"
+    "size": 635456,
+    "sha256": "31E079F02F0D107372FE6BFCE91ABBB615E8151B944357C1B63C01B10C6D306F"
   },
   "preview": {
     "name": "Rem_Crystal_Reverie_preview.png",
-    "size": 1026883,
-    "sha256": "57D2C70BAB8941205CBC33227F34929D8A44E33CA34087EEFA22C59B3B53D208",
+    "size": 1033588,
+    "sha256": "59F55DD817E028A5B49123D0E556B18744BCF716A52F1E32D7857BF18C3E6EE8",
     "width": 960,
     "height": 960
   },
   "files": [
     {
       "name": "Rem_Crystal_Reverie_GT2_46mm.hwt",
-      "size": 636470,
-      "sha256": "020D2E6A6AF9A407FA8760904D8D7DE54178A098818B831656B20F1D790496EA",
+      "size": 635456,
+      "sha256": "31E079F02F0D107372FE6BFCE91ABBB615E8151B944357C1B63C01B10C6D306F",
       "download_url": null
     },
     {
       "name": "Rem_Crystal_Reverie_preview.png",
-      "size": 1026883,
-      "sha256": "57D2C70BAB8941205CBC33227F34929D8A44E33CA34087EEFA22C59B3B53D208",
+      "size": 1033588,
+      "sha256": "59F55DD817E028A5B49123D0E556B18744BCF716A52F1E32D7857BF18C3E6EE8",
       "download_url": null
     },
     {
       "name": "Rem_Crystal_Reverie_preview_454.png",
-      "size": 276698,
-      "sha256": "9878441FD8CAED1D51375C273E55693C7C98973CD5A2F61C6F8472B71D5EB6FD",
+      "size": 276543,
+      "sha256": "CC1C33A52AA5A64C29E9E830B0539D2B8511DFA75A7E5175C7B8ABC1FFA76889",
       "download_url": null
     },
     {
       "name": "README.md",
-      "size": 9563,
-      "sha256": "67D80F2D627EE72E9B4E1DCF000854403CD99FB465A901BB3C310C3B91CA9306",
+      "size": 9785,
+      "sha256": "750E27EED3B1B0D03747FDE778ADD1950716B8E208C2805EBD58FB14AD73AA3D",
       "download_url": null
     }
   ],
@@ -64,7 +64,7 @@
   "hardware_validated": false,
   "weather_supported": true,
   "aod_included": false,
-  "built_at": "2026-12-26T01:30:16.010Z",
+  "built_at": "2026-12-26T02:13:59.712Z",
   "verification": {
     "result": "PASS_WITH_WARNINGS_FORMAT_ONLY",
     "passed": 40,

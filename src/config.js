@@ -82,35 +82,36 @@ const LAYOUT = Object.freeze({
   // Left steps ring: icon + 5-digit number + Chinese label all inside the circle.
   steps: Object.freeze({
     cx: 68,
-    cy: 205,
+    cy: 248,
     radius: 43,
     lineWidth: 6,
-    widget: Object.freeze({ x: 14, y: 151, w: 108, h: 108 }),
-    number: Object.freeze({ x: 36, y: 196, w: 65, h: 22, cellW: 13, cellH: 22, places: 5 }),
-    label: Object.freeze({ x: 68, y: 227, text: '步数' }),
+    widget: Object.freeze({ x: 14, y: 194, w: 108, h: 108 }),
+    number: Object.freeze({ x: 36, y: 239, w: 65, h: 22, cellW: 13, cellH: 22, places: 5 }),
+    label: Object.freeze({ x: 68, y: 270, text: '步数' }),
   }),
   // Right heart-rate ring: icon + 3-digit number + Chinese label inside.
   heart: Object.freeze({
     cx: 388,
-    cy: 205,
+    cy: 248,
     radius: 43,
     lineWidth: 6,
-    widget: Object.freeze({ x: 334, y: 151, w: 108, h: 108 }),
-    number: Object.freeze({ x: 366, y: 197, w: 45, h: 20, cellW: 15, cellH: 20, places: 3 }),
-    label: Object.freeze({ x: 388, y: 227, text: '心率' }),
+    widget: Object.freeze({ x: 334, y: 194, w: 108, h: 108 }),
+    number: Object.freeze({ x: 366, y: 240, w: 45, h: 20, cellW: 15, cellH: 20, places: 3 }),
+    label: Object.freeze({ x: 388, y: 270, text: '心率' }),
   }),
-  // Bottom-left live weather: temperature (value 4) + static ℃ + icon (value 53).
+  // Bottom-left live weather inside a small circle (centre 160,406, R=28):
+  // temperature (value 4) + static ℃ + icon (value 53).
   weather: Object.freeze({
-    widget: Object.freeze({ x: 132, y: 390, w: 72, h: 48 }),
-    temp: Object.freeze({ x: 134, y: 394, w: 30, h: 20, cellW: 15, cellH: 20, places: 2 }),
-    degree: Object.freeze({ x: 172, y: 405 }),
-    icon: Object.freeze({ x: 146, y: 414, w: 24, h: 24 }),
+    widget: Object.freeze({ x: 126, y: 372, w: 68, h: 68 }),
+    temp: Object.freeze({ x: 138, y: 391, w: 30, h: 20, cellW: 15, cellH: 20, places: 2 }),
+    degree: Object.freeze({ x: 172, y: 402 }),
+    icon: Object.freeze({ x: 150, y: 408, w: 20, h: 20 }),
   }),
-  // Bottom-right floating battery percentage.
+  // Bottom-right battery percentage inside a small circle (centre 256,406, R=28).
   battery: Object.freeze({
-    widget: Object.freeze({ x: 225, y: 403, w: 56, h: 26 }),
-    number: Object.freeze({ x: 229, y: 407, w: 36, h: 18, cellW: 12, cellH: 18, places: 3 }),
-    percent: Object.freeze({ x: 267, y: 407, w: 10, h: 18 }),
+    widget: Object.freeze({ x: 222, y: 372, w: 68, h: 68 }),
+    number: Object.freeze({ x: 231, y: 396, w: 36, h: 18, cellW: 12, cellH: 18, places: 3 }),
+    percent: Object.freeze({ x: 267, y: 396, w: 10, h: 18 }),
   }),
 });
 

@@ -396,6 +396,49 @@ function drawFootprintsIcon(g, cx, cy, size = 14) {
   g.restore();
 }
 
+// Smaller circular glass ring for the bottom-left weather and bottom-right
+// battery readouts (R=28, stroke 4.5, outer rim R+3.5, ticks to R+5.5).
+function drawMiniCircle(g, cx, cy, R = 28, lineWidth = 4.5) {
+  g.save();
+  const grad = g.createRadialGradient(cx, cy, 4, cx, cy, R + 5);
+  grad.addColorStop(0, 'rgba(9, 28, 80, 0.80)');
+  grad.addColorStop(0.6, 'rgba(8, 25, 72, 0.68)');
+  grad.addColorStop(0.86, 'rgba(12, 38, 100, 0.34)');
+  grad.addColorStop(1, 'rgba(10, 30, 80, 0)');
+  g.fillStyle = grad;
+  g.beginPath();
+  g.arc(cx, cy, R + 5, 0, Math.PI * 2);
+  g.fill();
+  // Main ring track.
+  g.strokeStyle = 'rgba(214, 245, 255, 0.78)';
+  g.lineWidth = lineWidth;
+  g.beginPath();
+  g.arc(cx, cy, R, 0, Math.PI * 2);
+  g.stroke();
+  // Inner icy highlight.
+  g.strokeStyle = 'rgba(255, 255, 255, 0.30)';
+  g.lineWidth = 1;
+  g.beginPath();
+  g.arc(cx, cy, R - lineWidth * 0.28, 0, Math.PI * 2);
+  g.stroke();
+  // Thin outer rim and 12 small ticks.
+  g.strokeStyle = 'rgba(190, 236, 255, 0.52)';
+  g.lineWidth = 0.9;
+  g.beginPath();
+  g.arc(cx, cy, R + 3.5, 0, Math.PI * 2);
+  g.stroke();
+  for (let i = 0; i < 12; i++) {
+    const a = (i * 30 - 90) * DEG;
+    g.strokeStyle = i % 3 === 0 ? 'rgba(220, 248, 255, 0.72)' : 'rgba(180, 232, 255, 0.42)';
+    g.lineWidth = i % 3 === 0 ? 1 : 0.7;
+    g.beginPath();
+    g.moveTo(cx + Math.cos(a) * (R + 3.5), cy + Math.sin(a) * (R + 3.5));
+    g.lineTo(cx + Math.cos(a) * (R + (i % 3 === 0 ? 5.8 : 5.0)), cy + Math.sin(a) * (R + (i % 3 === 0 ? 5.8 : 5.0)));
+    g.stroke();
+  }
+  g.restore();
+}
+
 // Draw the complete static art layer on a 454 x 454 canvas.
 // The supplied background is clean (no baked UI), so no old-UI masking is
 // needed; only subtle auras, glass rings, simple icons and labels are added.
@@ -410,18 +453,20 @@ function composeBackground(bgImage) {
   // reaches the face-safe rectangle (x 150..304, y 130..310).
   softTextAura(g, 228, 30, 78, 18, 0.55);      // date row
   softTextAura(g, 227, 74, 116, 36, 0.66);     // top time
-  softTextAura(g, 158, 410, 44, 28, 0.55);     // bottom-left weather
-  softTextAura(g, 256, 416, 38, 18, 0.55);     // bottom-right battery
+  softTextAura(g, LAYOUT.weather.widget.x + LAYOUT.weather.widget.w / 2, LAYOUT.weather.widget.y + LAYOUT.weather.widget.h / 2, 38, 38, 0.46);
+  softTextAura(g, LAYOUT.battery.widget.x + LAYOUT.battery.widget.w / 2, LAYOUT.battery.widget.y + LAYOUT.battery.widget.h / 2, 38, 38, 0.46);
   softTextAura(g, LAYOUT.steps.cx, LAYOUT.steps.cy, 58, 58, 0.48);
   softTextAura(g, LAYOUT.heart.cx, LAYOUT.heart.cy, 58, 58, 0.48);
 
   // Circular ring widgets (live arcs + numbers are drawn by the watch).
   glassDisc(g, LAYOUT.steps.cx, LAYOUT.steps.cy, 54, LAYOUT.steps.radius);
   glassDisc(g, LAYOUT.heart.cx, LAYOUT.heart.cy, 54, LAYOUT.heart.radius);
+  drawMiniCircle(g, LAYOUT.weather.widget.x + LAYOUT.weather.widget.w / 2, LAYOUT.weather.widget.y + LAYOUT.weather.widget.h / 2, 28, 4.5);
+  drawMiniCircle(g, LAYOUT.battery.widget.x + LAYOUT.battery.widget.w / 2, LAYOUT.battery.widget.y + LAYOUT.battery.widget.h / 2, 28, 4.5);
 
   // Simple icons + Chinese labels inside each ring (no STEPS/BPM, no boxes).
-  drawFootprintsIcon(g, LAYOUT.steps.cx, 183, 14);
-  drawHeartIcon(g, LAYOUT.heart.cx, 183, 13);
+  drawFootprintsIcon(g, LAYOUT.steps.cx, LAYOUT.steps.cy - 22, 14);
+  drawHeartIcon(g, LAYOUT.heart.cx, LAYOUT.heart.cy - 22, 13);
   drawFloatingText(g, LAYOUT.steps.label.text, LAYOUT.steps.label.x, LAYOUT.steps.label.y, {
     font: '700 11px "Microsoft YaHei", "Segoe UI", sans-serif', outline: 2.4, glowBlur: 2.0,
   });

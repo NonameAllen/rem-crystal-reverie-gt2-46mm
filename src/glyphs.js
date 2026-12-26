@@ -136,10 +136,10 @@ const MEDIUM_STYLE = {
   outline: { color: 'rgba(2, 10, 32, 0.86)', width: 1.0 },
 };
 const TIME_STYLE = {
-  family: LATIN, weight: 700, size: 67, padX: 2.4, padY: 2.5,
+  family: LATIN, weight: 300, size: 68, padX: 2.0, padY: 2.0,
   fillTop: '#ffffff', fillMid: '#f0fcff', fillBottom: '#a6e3ff',
-  glow: { color: 'rgba(80, 194, 255, 0.95)', blur: 5, passes: 2 },
-  outline: { color: 'rgba(2, 8, 28, 0.95)', width: 2.2 },
+  glow: { color: 'rgba(80, 194, 255, 0.85)', blur: 3.5, passes: 1 },
+  outline: { color: 'rgba(2, 8, 28, 0.92)', width: 1.2 },
 };
 const DATE_STYLE = {
   family: LATIN, weight: 700, size: 20, padX: 0.6, padY: 1,
@@ -206,7 +206,7 @@ function makeArc(size, radius, lineWidth, stops, glowColor) {
 // 11 weather icons for value code 53 (GT2-family / fara spec 1.0).
 // Verified Kanagawa index semantics: 1-2 sun, 5-6 rain, otherwise cloud.
 function makeWeatherIcon(index) {
-  const S = 24;
+  const S = 20;
   const c = createCanvas(S, S);
   const g = c.getContext('2d');
   g.clearRect(0, 0, S, S);

@@ -1,6 +1,6 @@
 {
   "project": "Rem Crystal Reverie - Huawei Watch GT2 46mm watch face",
-  "builtAt": "2026-12-26T01:30:16.010Z",
+  "builtAt": "2026-12-26T02:13:59.712Z",
   "buildHost": {
     "node": "v24.14.1",
     "platform": "win32",
@@ -33,8 +33,8 @@
   },
   "output": {
     "hwt": "Rem_Crystal_Reverie_GT2_46mm.hwt",
-    "hwtBytes": 636470,
-    "hwtSha256": "020D2E6A6AF9A407FA8760904D8D7DE54178A098818B831656B20F1D790496EA"
+    "hwtBytes": 635456,
+    "hwtSha256": "31E079F02F0D107372FE6BFCE91ABBB615E8151B944357C1B63C01B10C6D306F"
   },
   "inputs": {
     "background": "input/background_clean_1254.png",
@@ -49,9 +49,9 @@
   "compression": {
     "backgroundFlattenTolerance": 16,
     "thumbnailFlattenTolerance": 48,
-    "backgroundPackedBytes": 426540,
-    "totalPictureBytesIncludingTable": 671640,
-    "bodyBytes": 671648,
+    "backgroundPackedBytes": 427176,
+    "totalPictureBytesIncludingTable": 657836,
+    "bodyBytes": 657844,
     "largestPictures": [
       {
         "index": 2,
@@ -59,7 +59,7 @@
         "w": 454,
         "h": 454,
         "format": "ARGB8888",
-        "packedBytes": 426540
+        "packedBytes": 427176
       },
       {
         "index": 1,
@@ -67,7 +67,7 @@
         "w": 250,
         "h": 250,
         "format": "ARGB8888",
-        "packedBytes": 76144
+        "packedBytes": 77060
       },
       {
         "index": 89,
@@ -86,28 +86,20 @@
         "packedBytes": 18380
       },
       {
-        "index": 3,
-        "name": "003",
-        "w": 40,
-        "h": 56,
-        "format": "ARGB8888",
-        "packedBytes": 6556
-      },
-      {
         "index": 11,
         "name": "011",
         "w": 40,
         "h": 56,
         "format": "ARGB8888",
-        "packedBytes": 6544
+        "packedBytes": 5592
       },
       {
-        "index": 12,
-        "name": "012",
+        "index": 3,
+        "name": "003",
         "w": 40,
         "h": 56,
         "format": "ARGB8888",
-        "packedBytes": 6380
+        "packedBytes": 5492
       },
       {
         "index": 9,
@@ -115,7 +107,15 @@
         "w": 40,
         "h": 56,
         "format": "ARGB8888",
-        "packedBytes": 6376
+        "packedBytes": 5156
+      },
+      {
+        "index": 12,
+        "name": "012",
+        "w": 40,
+        "h": 56,
+        "format": "ARGB8888",
+        "packedBytes": 5140
       }
     ],
     "note": "HW.flatten keeps edges and merges only nearly-equal horizontal runs; 8888 pictures are RLE-packed by the editor core."
@@ -136,8 +136,8 @@
     },
     "afterCompression": {
       "pixels": 27720,
-      "changed": 18897,
-      "meanMaxChannelDiff": 3.5209,
+      "changed": 18896,
+      "meanMaxChannelDiff": 3.5199,
       "maxChannelDiff": 12
     }
   },
@@ -241,7 +241,7 @@
       "kind": "arc",
       "source": 161,
       "x": 14,
-      "y": 151,
+      "y": 194,
       "w": 108,
       "h": 108
     },
@@ -250,7 +250,7 @@
       "kind": "number",
       "source": 0,
       "x": 36,
-      "y": 196,
+      "y": 239,
       "w": 65,
       "h": 22
     },
@@ -259,7 +259,7 @@
       "kind": "arc",
       "source": 157,
       "x": 334,
-      "y": 151,
+      "y": 194,
       "w": 108,
       "h": 108
     },
@@ -268,7 +268,7 @@
       "kind": "number",
       "source": 2,
       "x": 366,
-      "y": 197,
+      "y": 240,
       "w": 45,
       "h": 20
     },
@@ -276,8 +276,8 @@
       "group": "widget:battery",
       "kind": "number",
       "source": 9,
-      "x": 229,
-      "y": 407,
+      "x": 231,
+      "y": 396,
       "w": 36,
       "h": 18
     },
@@ -285,16 +285,16 @@
       "group": "widget:weather",
       "kind": "digit",
       "source": 53,
-      "x": 146,
-      "y": 414,
+      "x": 150,
+      "y": 408,
       "count": 11
     },
     {
       "group": "widget:weather",
       "kind": "number",
       "source": 4,
-      "x": 134,
-      "y": 394,
+      "x": 138,
+      "y": 391,
       "w": 30,
       "h": 20
     }
@@ -506,7 +506,7 @@
       "kind": "widget",
       "name": "Steps widget",
       "x": 14,
-      "y": 151,
+      "y": 194,
       "w": 108,
       "h": 108
     },
@@ -516,7 +516,7 @@
       "name": "Steps arc",
       "source": 161,
       "x": 14,
-      "y": 151,
+      "y": 194,
       "w": 108,
       "h": 108,
       "parent": "g3.c0",
@@ -532,7 +532,7 @@
       "name": "Steps number",
       "source": 0,
       "x": 36,
-      "y": 196,
+      "y": 239,
       "w": 65,
       "h": 22,
       "parent": "g3.c0",
@@ -556,7 +556,7 @@
       "kind": "widget",
       "name": "Heart rate widget",
       "x": 334,
-      "y": 151,
+      "y": 194,
       "w": 108,
       "h": 108
     },
@@ -566,7 +566,7 @@
       "name": "Heart rate arc",
       "source": 157,
       "x": 334,
-      "y": 151,
+      "y": 194,
       "w": 108,
       "h": 108,
       "parent": "g3.c1",
@@ -582,7 +582,7 @@
       "name": "Heart rate number",
       "source": 2,
       "x": 366,
-      "y": 197,
+      "y": 240,
       "w": 45,
       "h": 20,
       "parent": "g3.c1",
@@ -605,18 +605,18 @@
       "id": "g3.c2",
       "kind": "widget",
       "name": "Battery widget",
-      "x": 225,
-      "y": 403,
-      "w": 56,
-      "h": 26
+      "x": 222,
+      "y": 372,
+      "w": 68,
+      "h": 68
     },
     {
       "id": "g3.c2.l0",
       "kind": "number",
       "name": "Battery number",
       "source": 9,
-      "x": 229,
-      "y": 407,
+      "x": 231,
+      "y": 396,
       "w": 36,
       "h": 18,
       "parent": "g3.c2",
@@ -639,20 +639,20 @@
       "id": "g3.c3",
       "kind": "widget",
       "name": "Widget 4",
-      "x": 132,
-      "y": 390,
-      "w": 72,
-      "h": 48
+      "x": 126,
+      "y": 372,
+      "w": 68,
+      "h": 68
     },
     {
       "id": "g3.c3.l0",
       "kind": "digit",
       "name": "value 53",
       "source": 53,
-      "x": 146,
-      "y": 414,
-      "w": 24,
-      "h": 24,
+      "x": 150,
+      "y": 408,
+      "w": 20,
+      "h": 20,
       "parent": "g3.c3",
       "digits": [
         73,
@@ -674,8 +674,8 @@
       "kind": "number",
       "name": "value 4 number",
       "source": 4,
-      "x": 134,
-      "y": 394,
+      "x": 138,
+      "y": 391,
       "w": 30,
       "h": 20,
       "parent": "g3.c3",
