@@ -82,41 +82,41 @@ const LAYOUT = Object.freeze({
   // Left steps ring: icon + 5-digit number + Chinese label all inside the circle.
   steps: Object.freeze({
     cx: 68,
-    cy: 248,
+    cy: 232,
     radius: 43,
     lineWidth: 6,
-    widget: Object.freeze({ x: 14, y: 194, w: 108, h: 108 }),
-    number: Object.freeze({ x: 36, y: 239, w: 65, h: 22, cellW: 13, cellH: 22, places: 5 }),
-    label: Object.freeze({ x: 68, y: 270, text: '步数' }),
+    widget: Object.freeze({ x: 14, y: 178, w: 108, h: 108 }),
+    number: Object.freeze({ x: 36, y: 221, w: 65, h: 22, cellW: 13, cellH: 22, places: 5 }),
+    label: Object.freeze({ x: 68, y: 254, text: '步数' }),
   }),
   // Right heart-rate ring: icon + 3-digit number + Chinese label inside.
   heart: Object.freeze({
-    cx: 388,
-    cy: 248,
+    cx: 386,
+    cy: 232,
     radius: 43,
     lineWidth: 6,
-    widget: Object.freeze({ x: 334, y: 194, w: 108, h: 108 }),
-    number: Object.freeze({ x: 366, y: 240, w: 45, h: 20, cellW: 15, cellH: 20, places: 3 }),
-    label: Object.freeze({ x: 388, y: 270, text: '心率' }),
+    widget: Object.freeze({ x: 332, y: 178, w: 108, h: 108 }),
+    number: Object.freeze({ x: 364, y: 222, w: 45, h: 20, cellW: 15, cellH: 20, places: 3 }),
+    label: Object.freeze({ x: 386, y: 254, text: '心率' }),
   }),
-  // Bottom-left live weather inside a small glass circle (centre 179,404, R=28,
-  // symmetric with battery about the screen centre line x=227).
+  // Bottom-left live weather inside a small glass circle (centre 158,404, R=28).
+  // Matches Reference A bottom-left weather position; battery sits bottom-centre.
   weather: Object.freeze({
-    widget: Object.freeze({ x: 145, y: 370, w: 68, h: 68 }),
+    widget: Object.freeze({ x: 124, y: 370, w: 68, h: 68 }),
     // Top -> bottom: weather icon, temperature + ℃, weather text.
-    icon: Object.freeze({ x: 170, y: 380, w: 18, h: 18 }),
-    temp: Object.freeze({ x: 186, y: 400, w: 22, h: 16, cellW: 11, cellH: 16, places: 2 }),
-    degree: Object.freeze({ x: 189, y: 408 }),
+    icon: Object.freeze({ x: 149, y: 379, w: 18, h: 18 }),
+    temp: Object.freeze({ x: 163, y: 398, w: 22, h: 16, cellW: 11, cellH: 16, places: 2 }),
+    degree: Object.freeze({ x: 168, y: 406 }),
     // GT2 HWT has no weather-condition text value code; this label is static
     // background text (default 多云), while icon and temperature are live.
-    condition: Object.freeze({ x: 179, y: 422, text: '多云' }),
+    condition: Object.freeze({ x: 158, y: 423, text: '多云' }),
   }),
-  // Bottom-right battery percentage inside a small glass circle (centre 275,404, R=28).
+  // Bottom-centre battery percentage inside a small glass circle (centre 255,404, R=28).
   battery: Object.freeze({
-    widget: Object.freeze({ x: 241, y: 370, w: 68, h: 68 }),
-    number: Object.freeze({ x: 251, y: 405, w: 36, h: 18, cellW: 12, cellH: 18, places: 3 }),
-    percent: Object.freeze({ x: 287, y: 405, w: 10, h: 18 }),
-    icon: Object.freeze({ cx: 275, cy: 395 }),
+    widget: Object.freeze({ x: 221, y: 370, w: 68, h: 68 }),
+    number: Object.freeze({ x: 232, y: 407, w: 36, h: 18, cellW: 12, cellH: 18, places: 3 }),
+    percent: Object.freeze({ x: 268, y: 407, w: 10, h: 18 }),
+    icon: Object.freeze({ cx: 255, cy: 393 }),
   }),
 });
 

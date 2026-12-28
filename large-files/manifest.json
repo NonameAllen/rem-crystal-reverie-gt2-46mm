@@ -84,8 +84,8 @@
   },
   {
     "path": "release/Rem_Crystal_Reverie_GT2_46mm.hwt",
-    "size": 643360,
-    "sha256": "2C412867C4D725DF1B349AA88C3708700B778513B10898D88FFAC6FA0201D6FB",
+    "size": 648006,
+    "sha256": "C913A13D384CB9C4EFA712F1A65E300365B32626F2541D0B0A2C2D26E8364230",
     "dir": "release/parts",
     "parts": [
       "part-00.bin",
@@ -102,8 +102,8 @@
   },
   {
     "path": "release/Rem_Crystal_Reverie_preview.png",
-    "size": 1042320,
-    "sha256": "22AEE8B6B7FEA36ECB53DF306DCE62C25F67B1881B6160791FAAF697E4FD6829",
+    "size": 1046441,
+    "sha256": "EC01186B0C269E98C97B3EBC9D8C305F22AC13EDEECDA0AD8FE19F3FEB4CCC45",
     "dir": "release/parts",
     "parts": [
       "preview-part-00.bin",
@@ -126,8 +126,8 @@
   },
   {
     "path": "release/Rem_Crystal_Reverie_preview_454.png",
-    "size": 279493,
-    "sha256": "2C3F67668CC1CB657D9126EA31AF64863CEEB9827F0EA3A9E56A8D680A088BD2",
+    "size": 281003,
+    "sha256": "36368DB08957455108890EF654E20C4440640D8B14D6D3BC8CF3DA322C8B72D5",
     "dir": "release/parts",
     "parts": [
       "preview454-part-00.bin",
@@ -135,6 +135,61 @@
       "preview454-part-02.bin",
       "preview454-part-03.bin",
       "preview454-part-04.bin"
+    ]
+  },
+  {
+    "path": "docs/restore-v1/static_preview_454.png",
+    "size": 281003,
+    "sha256": "36368DB08957455108890EF654E20C4440640D8B14D6D3BC8CF3DA322C8B72D5",
+    "dir": "large-files/docs_restore-v1_static_preview_454.png",
+    "parts": [
+      "part-00.bin",
+      "part-01.bin",
+      "part-02.bin",
+      "part-03.bin",
+      "part-04.bin"
+    ]
+  },
+  {
+    "path": "docs/restore-v1/static_preview_960.png",
+    "size": 1046441,
+    "sha256": "EC01186B0C269E98C97B3EBC9D8C305F22AC13EDEECDA0AD8FE19F3FEB4CCC45",
+    "dir": "large-files/docs_restore-v1_static_preview_960.png",
+    "parts": [
+      "part-00.bin",
+      "part-01.bin",
+      "part-02.bin",
+      "part-03.bin",
+      "part-04.bin",
+      "part-05.bin",
+      "part-06.bin",
+      "part-07.bin",
+      "part-08.bin",
+      "part-09.bin",
+      "part-10.bin",
+      "part-11.bin",
+      "part-12.bin",
+      "part-13.bin",
+      "part-14.bin",
+      "part-15.bin"
+    ]
+  },
+  {
+    "path": "docs/restore-v1/compare_A_vs_static.png",
+    "size": 633881,
+    "sha256": "F07E25F5F5602B6F854CBCCDCD11285EF2033752493C234DD0FC118492AD6767",
+    "dir": "large-files/docs_restore-v1_compare_A_vs_static.png",
+    "parts": [
+      "part-00.bin",
+      "part-01.bin",
+      "part-02.bin",
+      "part-03.bin",
+      "part-04.bin",
+      "part-05.bin",
+      "part-06.bin",
+      "part-07.bin",
+      "part-08.bin",
+      "part-09.bin"
     ]
   }
 ]

@@ -1,8 +1,8 @@
 {
   "hwt": {
     "name": "Rem_Crystal_Reverie_GT2_46mm.hwt",
-    "size": 643360,
-    "sha256": "2C412867C4D725DF1B349AA88C3708700B778513B10898D88FFAC6FA0201D6FB",
+    "size": 648006,
+    "sha256": "C913A13D384CB9C4EFA712F1A65E300365B32626F2541D0B0A2C2D26E8364230",
     "parts": [
       "part-00.bin",
       "part-01.bin",
@@ -18,8 +18,8 @@
   },
   "preview": {
     "name": "Rem_Crystal_Reverie_preview.png",
-    "size": 1042320,
-    "sha256": "22AEE8B6B7FEA36ECB53DF306DCE62C25F67B1881B6160791FAAF697E4FD6829",
+    "size": 1046441,
+    "sha256": "EC01186B0C269E98C97B3EBC9D8C305F22AC13EDEECDA0AD8FE19F3FEB4CCC45",
     "parts": [
       "preview-part-00.bin",
       "preview-part-01.bin",
@@ -41,8 +41,8 @@
   },
   "preview454": {
     "name": "Rem_Crystal_Reverie_preview_454.png",
-    "size": 279493,
-    "sha256": "2C3F67668CC1CB657D9126EA31AF64863CEEB9827F0EA3A9E56A8D680A088BD2",
+    "size": 281003,
+    "sha256": "36368DB08957455108890EF654E20C4440640D8B14D6D3BC8CF3DA322C8B72D5",
     "parts": [
       "preview454-part-00.bin",
       "preview454-part-01.bin",

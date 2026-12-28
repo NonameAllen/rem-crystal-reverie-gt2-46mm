@@ -7,6 +7,7 @@ const HW = require('../vendor/huawei-watchface-editor/core.js');
 // Local fonts make the build reproducible on this Windows workstation.
 // If they are missing, canvas falls back to the generic families below.
 const FONT_CANDIDATES = [
+  'C:/Windows/Fonts/segoeui.ttf',
   'C:/Windows/Fonts/segoeuib.ttf',
   'C:/Windows/Fonts/segoeuisl.ttf',
   'C:/Windows/Fonts/msyhbd.ttc',
@@ -142,10 +143,10 @@ const MEDIUM_STYLE = {
   outline: { color: 'rgba(2, 10, 32, 0.86)', width: 1.0 },
 };
 const TIME_STYLE = {
-  family: LATIN, weight: 300, size: 68, padX: 2.0, padY: 2.0,
+  family: LATIN, weight: 400, size: 68, padX: 2.0, padY: 2.0,
   fillTop: '#ffffff', fillMid: '#f0fcff', fillBottom: '#a6e3ff',
-  glow: { color: 'rgba(80, 194, 255, 0.85)', blur: 3.5, passes: 1 },
-  outline: { color: 'rgba(2, 8, 28, 0.92)', width: 1.2 },
+  glow: { color: 'rgba(80, 194, 255, 0.88)', blur: 4, passes: 1 },
+  outline: { color: 'rgba(2, 8, 28, 0.94)', width: 1.4 },
 };
 const DATE_STYLE = {
   family: LATIN, weight: 700, size: 20, padX: 0.6, padY: 1,

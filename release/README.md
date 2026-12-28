@@ -16,9 +16,9 @@
 
 | 文件 | 大小（字节） | SHA256（大写） | 说明 |
 | --- | ---: | --- | --- |
-| `Rem_Crystal_Reverie_GT2_46mm.hwt` | 643360 | `2C412867C4D725DF1B349AA88C3708700B778513B10898D88FFAC6FA0201D6FB` | 表盘安装包，唯一需要安装到手机/手表的文件 |
-| `Rem_Crystal_Reverie_preview.png` | 1042320 | `22AEE8B6B7FEA36ECB53DF306DCE62C25F67B1881B6160791FAAF697E4FD6829` | 960×960 预览图（数字为示意值） |
-| `Rem_Crystal_Reverie_preview_454.png` | 279493 | `2C3F67668CC1CB657D9126EA31AF64863CEEB9827F0EA3A9E56A8D680A088BD2` | 454×454 实际尺寸预览图（数字为示意值） |
+| `Rem_Crystal_Reverie_GT2_46mm.hwt` | 648006 | `C913A13D384CB9C4EFA712F1A65E300365B32626F2541D0B0A2C2D26E8364230` | 表盘安装包，唯一需要安装到手机/手表的文件 |
+| `Rem_Crystal_Reverie_preview.png` | 1046441 | `EC01186B0C269E98C97B3EBC9D8C305F22AC13EDEECDA0AD8FE19F3FEB4CCC45` | 960×960 预览图（数字为示意值） |
+| `Rem_Crystal_Reverie_preview_454.png` | 281003 | `36368DB08957455108890EF654E20C4440640D8B14D6D3BC8CF3DA322C8B72D5` | 454×454 实际尺寸预览图（数字为示意值） |
 
 ### 发布辅助文件
 
@@ -62,9 +62,9 @@
 安装前建议核对文件完整性。校验值与 `SHA256SUMS.txt` 一致，均使用大写十六进制：
 
 ```text
-2C412867C4D725DF1B349AA88C3708700B778513B10898D88FFAC6FA0201D6FB  Rem_Crystal_Reverie_GT2_46mm.hwt
-22AEE8B6B7FEA36ECB53DF306DCE62C25F67B1881B6160791FAAF697E4FD6829  Rem_Crystal_Reverie_preview.png
-2C3F67668CC1CB657D9126EA31AF64863CEEB9827F0EA3A9E56A8D680A088BD2  Rem_Crystal_Reverie_preview_454.png
+C913A13D384CB9C4EFA712F1A65E300365B32626F2541D0B0A2C2D26E8364230  Rem_Crystal_Reverie_GT2_46mm.hwt
+EC01186B0C269E98C97B3EBC9D8C305F22AC13EDEECDA0AD8FE19F3FEB4CCC45  Rem_Crystal_Reverie_preview.png
+36368DB08957455108890EF654E20C4440640D8B14D6D3BC8CF3DA322C8B72D5  Rem_Crystal_Reverie_preview_454.png
 ```
 
 ### 在 Android 上用 Termux 校验
@@ -79,7 +79,7 @@ sha256sum Rem_Crystal_Reverie_GT2_46mm.hwt
 sha256sum -c SHA256SUMS.txt
 ```
 
-`Rem_Crystal_Reverie_GT2_46mm.hwt` 的 SHA256 应为：`2C412867C4D725DF1B349AA88C3708700B778513B10898D88FFAC6FA0201D6FB`。
+`Rem_Crystal_Reverie_GT2_46mm.hwt` 的 SHA256 应为：`C913A13D384CB9C4EFA712F1A65E300365B32626F2541D0B0A2C2D26E8364230`。
 
 ### 用手机校验工具校验
 
@@ -98,8 +98,8 @@ sha256sum Rem_Crystal_Reverie_GT2_46mm.hwt
 ## 功能与已知限制
 
 - **仅 GT2 46mm**：`HWHD02`，454×454 圆形屏；禁止用于 GT2 42mm（`HWHD01`，390×390）或其他分辨率，详见上文「适用设备与禁止事项」。
-- **样例复刻布局**：顶部为日期与大号细体 `HH:MM`（Segoe UI Light/Semilight 300，无方框）；左侧步数环下移至圆心 `(68,248)`，环内为两只分离的清晰脚印图标（16×16）+ 数字 + 中文 `步数`；右侧心率环下移至圆心 `(388,248)`，环内为简易心形图标 + 数字 + 中文 `心率`（让出背景 `Re` 文字区域）；左下为精致磨砂玻璃小圆章（R=28，圆心 179,404），内容从上到下为 **天气图标 → 温度 `18℃`（缩小为 11×16 数字，`℃` 12px）→ 天气文字 `多云`**；右下为同样式小圆章（R=28，圆心 275,404），内容从上到下为 **竖置静态电池图标 → 动态电量 `78%`**。两个小圆章关于屏幕竖直中线 `x=227` 对称（179 与 275 中点为 227）且同高 y=404。
-- **背景与动态温度/天气**：背景使用用户提供的干净 1254×1254 雷姆原画（无旧 UI，无需遮罩）。温度使用值码 4（2 位 11×16 数字 + 8×16 负号图片 + 12px 静态 `℃`），天气图标使用值码 53（11 张 18×18 图标，容器 data_type 21）；数值依赖手机/华为运动健康同步天气到手表。没有天气文字值码，因此天气文字 `多云` 为静态背景文字；竖置电池图标同为静态背景图标，电量百分比为动态值码 9。月份使用 13 张图（索引 1–12），星期使用 8 张图（索引 1–7 = 周一至周日）；步数/心率圆弧 center_point 为图片内坐标。
+- **第一版布局还原**：顶部居中日期 + 大号白色 `HH:MM`（Segoe UI Regular 400，68px，描边 1.4、柔光，无方框）；左侧步数圆形 HUD 圆心 `(68,232)`（顶部 y=178，保留背景 Re:Zero 标题），内含两只分离脚印图标 + 5 位数字 + 中文 `步数`；右侧心率圆形 HUD 圆心 `(386,232)`，与左侧关于屏幕中线 `x=227` 精确对称，内含心形图标 + 3 位数字 + 中文 `心率`（淡粉色进度环）；左下天气 HUD 圆心 `(158,404)`、R=28，内容从上到下为 **天气图标 → 温度 `18℃`（11×16 数字、`℃` 12px）→ 天气文字 `多云`**；底部中间电量 HUD 圆心 `(255,404)`、R=28，内容从上到下为 **竖置电池图标 → 电量 `78%`**。天气与电量分成两个独立圆形 HUD，电量不再放在右下角。
+- **背景与动态数据**：背景使用用户提供的干净 1254×1254 雷姆原画（未重裁切、未重新生成，无旧 UI，无需遮罩；Re:Zero 标题/日文副标题、链条、玫瑰、伸手均保留）。时间 59–62、日期 51/70/71、星期 52、步数 0/161、心率 2/157、电量 9、温度 4（2 位 11×16 数字 + 8×16 负号图 + 12px 静态 `℃`）、天气图标 53（11 张 18×18 图标，data_type 21）均为动态值码。天气数值依赖手机/华为运动健康同步到手表；没有天气文字值码，故 `多云` 为静态背景文字；竖置电池图标同为静态背景图形。月份 13 图（1–12）、星期 8 图（1–7=周一至周日）；圆弧 center_point 为图片内坐标 (54,54)。
 - **无 AOD**：未包含息屏常亮（Always-On Display）模式。
 - **尚未经过 GT2 46mm 真机验证**：当前仅在构建环境中完成了格式级检查（ZIP/CRC、华为二进制容器、图片编码、布局与值码、预览图等），未在 Android 手机与实体 GT2 46mm 上实际安装、显示或验证实时数据刷新。
 - **格式校验结果**：40 项通过（PASS）、2 项显式警告（WARN）、0 项失败（FAIL），结论为 `PASS_WITH_WARNINGS_FORMAT_ONLY`。两项警告分别是「未进行真机验证」与「天气数据依赖手机同步且未真机验证」。完整报告见 `docs/COMPATIBILITY_REPORT.md`（仓库内）与 `docs/verification.json`。
@@ -118,8 +118,8 @@ sha256sum Rem_Crystal_Reverie_GT2_46mm.hwt
 - 项目：Rem Crystal Reverie - Huawei Watch GT2 46mm watch face
 - 表盘标题：Rem Crystal Reverie（雷姆·晶蓝幻梦）
 - 发布版本：1.0.0
-- 构建时间（UTC）：2026-12-26T03:13:37.016Z
-- 表盘文件：`Rem_Crystal_Reverie_GT2_46mm.hwt`，643360 字节，SHA256 `2C412867C4D725DF1B349AA88C3708700B778513B10898D88FFAC6FA0201D6FB`
+- 构建时间（UTC）：2026-12-28T09:24:19.638Z
+- 表盘文件：`Rem_Crystal_Reverie_GT2_46mm.hwt`，648006 字节，SHA256 `C913A13D384CB9C4EFA712F1A65E300365B32626F2541D0B0A2C2D26E8364230`
 - 校验结论：`PASS_WITH_WARNINGS_FORMAT_ONLY`（40 PASS / 2 WARN / 0 FAIL）
 - 硬件验证：未进行；天气支持：是（值码 4/53，依赖手机同步）；AOD：无
 
